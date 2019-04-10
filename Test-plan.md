@@ -3,6 +3,7 @@ Here is a list of client behavior that requires testing before merging a PR.
 ### Basic Client Testing
 
 - [ ] I can successfully log in as journalist
+- [ ] I can successfully logout as journalist
 - [ ] I can send a document and message from the Source Interface and see it in the client
 - [ ] I can send a reply to a source from the client and see it show up in the reply box
 - [ ] I can refresh and see new source messages appear in the client
