@@ -1,8 +1,8 @@
 Welcome to the securedrop-client wiki! This wiki is used for developer resources. For documentation, see: https://github.com/freedomofpress/securedrop-client/blob/master/README.md
 
 You will find here:
-* [[UX Design Meetings]] - notes from intermittent discussions about UX design
-* [[Test plans]] - test plans for pre-release QA
+* [[Test plan]] - test plans for pre-release QA
+* UX Design Meetings - Coming soon...
 
 Please visit the SecureDrop wiki for other related resources:
 * [Development Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap) - for concise information about coming releases and prototyping work
