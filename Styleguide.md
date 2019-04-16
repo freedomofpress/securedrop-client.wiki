@@ -11,7 +11,7 @@ Zeplin is a utility Nina is using as the canonical reference for _styling_. [Thi
 ## Styling
 ### Getting Started
 - All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo.
-   - Zeplin does technically offer the option to download vector or raster format elements mockups in it. Don't use it.
+   - Zeplin _does_ technically offer the option to download vector or raster format elements mockups in it. Pls to not use!
    - Because the mockups may have inconsistencies in elements across different pages, please _**do not**_ pull SVGs from Zeplin.
 - [Public Zeplin link](https://scene.zeplin.io/project/5c807ea562f734bd2756b243) 
   - For a very high-overview quick-reference on global color and text styles.
