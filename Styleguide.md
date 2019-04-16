@@ -35,7 +35,7 @@ Zeplin is a utility Nina is using as the canonical reference for _styling_. [Thi
 The two fonts used in the client are [**Montserrat**](https://fonts.google.com/specimen/Montserrat) and [**Source Sans Pro**](https://fonts.google.com/specimen/Source+Sans+Pro)
 ![Montserrat + SourceSansPro](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/Screenshot%202019-04-16%2014.05.22.png)
   - Both are open sourced to the [SIL Open Font License](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL_web), via Google Fonts.
-  - All text in the client is styled with a font-family, font-weight, character-spacing, line-spacing, and padding.
+  - All text in the client is styled with a `font-family`, `font-weight`, `character-spacing`, `line-spacing`, `margins`, and `padding`. We've been told the UX Kid™ is rather fussy wrt well implemented typography.
   - QT rendering of `strong` and `italic` styling as text decoration are to be avoided.
     - Both font families have unique italic fonts, and a variety of font weights. 
     - In each instance of bolding, a unique weight has been specified; pls to look-up on the mockup's CSS in Zeplin
