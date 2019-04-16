@@ -9,7 +9,8 @@ Zeplin is a utility Nina is using as the canonical reference for _styling_. [Thi
 ## Styling
 - All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo
 - [Public Zeplin link](https://scene.zeplin.io/project/5c807ea562f734bd2756b243) 
-  - For a very high-overview quick-reference on global color and text styles
+  - For a very high-overview quick-reference on global color and text styles.
+  - Mockups can be viewed and zoomed-into from this link, but no CSS values are available, here.
 - [Private Zeplin link](https://zpl.io/2v7e0Z5) 
   - For detailed CSS values, you'll need access to this. Ping Nina, if you don't have an invite. ninavizz at gmail or on Slack/Gitter.
   - Webpage includes 2 primary nav items: Dashboard and Styleguide
