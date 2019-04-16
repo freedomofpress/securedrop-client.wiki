@@ -1,6 +1,6 @@
 ## Intro
-Nina and Allie have split communicating about UX into two segments: "Styling" and "Behavior." 
-Styling references visual design things, whereas behavior references interactivity. Between the two, are "States." 
+Nina and Allie have split communicating about UX into two segments: _Styling_ and _Behavior_. 
+_Styling_ references visual design things, whereas _behavior_ references interactivity. Between the two, are "States." 
 
 We have also split the UI into various named components and sections. [A quick guide](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c) to some of that.
 
