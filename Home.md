@@ -1,6 +1,7 @@
 Welcome to the securedrop-client wiki! This wiki is used for developer resources. For documentation, see: https://github.com/freedomofpress/securedrop-client/blob/master/README.md
 
 ### You will find here:
+* [[FAQ]] - helpful information for contributors 
 * [[Architecture]] - notes from architecture discussions
 * [[Test Plan]] - test plans for pre-release QA
 * [[Styleguide]] - there's a font, a color, a placement spec, a behavior spec, and SO MUCH MORE, for that!
