@@ -1,16 +1,18 @@
 ### Welcome!
-Nina and Allie have split communicating about UX into two segments: _Styling_ and _Behavior_. 
+We have split communicating about UX into two segments: _Styling_ and _Behavior_. 
 _Styling_ references visual design things, whereas _behavior_ references interactivity. Between the two, are "States." 
 
 We have also split the UI into various named components and sections. [A quick guide](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c) to some of that.
 
-Zeplin is a utility Nina is using as the canonical reference for _styling_. [This is a nice page](https://zeplin.io/why-zeplin) to learn a little more about what it offers, and how to use it. Zeplin does not however, offer behavioral specs. Links to prototypes with associated notes will be listed, below.
+Zeplin is a utility Nina is using as the canonical reference for _styling_. [This is a nice page](https://zeplin.io/why-zeplin) to learn a little more about what it offers, and how to use it. Zeplin does not however, offer behavioral specs. Links to interactive prototypes with associated notes will be listed, below. If you are interested in contributing to the UX _design_ of the Client (and to Zeplin) please reach out to Nina.
 
 ---
 
 ## Styling
 ### Getting Started
-- All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo
+- All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo.
+   - Zeplin does technically offer the option to download vector or raster format elements mockups in it. Don't use it.
+   - Because the mockups may have inconsistencies in elements across different pages, please _**do not**_ pull SVGs from Zeplin.
 - [Public Zeplin link](https://scene.zeplin.io/project/5c807ea562f734bd2756b243) 
   - For a very high-overview quick-reference on global color and text styles.
   - Mockups can be viewed and zoomed-into from this link, but no CSS values are available, here.
