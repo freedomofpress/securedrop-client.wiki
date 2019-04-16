@@ -19,14 +19,14 @@ Zeplin is a utility Nina is using as the canonical reference for _styling_. [Thi
 - [Private Zeplin link](https://zpl.io/2v7e0Z5) 
   - For detailed CSS values, you'll need access to this. Ping Nina, if you don't have an invite. ninavizz at gmail or on Slack/Gitter.
   - Webpage includes 2 primary nav items: Dashboard and Styleguide
-  - _**Dashboard**_ shows unique mockups for many pages
+  - _**Dashboard**_ shows full-page mockups for many pages
     - Use the tags at the top of the page, to navigate.
-      - Styling a Login page? Great, all screens that show when you click on the _Login_ tag, will be relevant. Styling the _Authentication widget_? Same.
+      - Styling a Login page? Great, all screens that show when you click on the _Login_ tag, will be relevant. Styling things to do with _Reply_ functionality? Same. Page components are broken-down by states and in more detail in the _Components_ section, though (sorry, the UX Kid did _not_ design Zeplin's UX!).
     - Click on any object within a mockup, and its CSS displays in a far-right column.
     - If something appears to be in greyscale, it is not yet final. Ping Nina.
   - _**Styleguide**_ has within it 2 nav sections: _Colors & Text_, and _Components_. This nav is to the far left of the screen, at the top.
-    - _**Components**_ has yet to be fleshed-out. _Nina is working on this._
-    - _**Colors & Text**_ remains very crude and is somewhat out of date. _Nina is working on this._
+    - **Components:** [Source List Items](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3e412b94a0d6c24d853d4), [Messaging](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3e3ff8b71d8495ae0cfe4), [Main Panes](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3e427ea78dc066b00825b), and [Conversation Pane items](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3f5af7ad7e610e236ba58) are all spec'd out, here.
+    - **Colors & Text** remains very crude and is somewhat out of date. _Nina is working on this._
 
 
 
