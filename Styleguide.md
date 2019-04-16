@@ -2,20 +2,37 @@
 Nina and Allie have split communicating about UX into two segments: "Styling" and "Behavior." 
 Styling references visual design things, whereas behavior references interactivity. Between the two, are "States." 
 
+We have also split the UI into various named components and sections. [A quick guide](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c) to some of that.
+
 Zeplin is a utility Nina is using as the canonical reference for _styling_. [This is a nice page](https://zeplin.io/why-zeplin) to learn a little more about what it offers, and how to use it. Zeplin does not however, offer behavioral specs. Links to prototypes with associated notes will be listed, below
 
 ## Styling
-[Public Zeplin link](https://zpl.io/2v7e0Z5) «·» [Invite only **Zeplin** page](https://scene.zeplin.io/project/5c807ea562f734bd2756b243)
-_Want an invite to the full Zeplin schtick?_ Ping ninavizz on Slack or in Gitter, or send me a gmail at ninavizz.
+- All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo
+- [Public Zeplin link](https://scene.zeplin.io/project/5c807ea562f734bd2756b243) 
+  - For a very high-overview quick-reference on global color and text styles
+- [Private Zeplin link](https://zpl.io/2v7e0Z5) 
+  - For detailed CSS values, you'll need access to this. Ping Nina, if you don't have an invite. ninavizz at gmail or on Slack/Gitter.
+  - Webpage includes 2 primary nav items: Dashboard and Styleguide
+  - _**Dashboard**_ shows unique mockups for many pages
+    - Use the tags at the top of the page, to navigate.
+      - Styling a Login page? Great, all screens that show when you click on the _Login_ tag, will be relevant. Styling the _Authentication widget_? Same.
+    - Click on any object within a mockup, and its CSS displays in a far-right column.
+    - If something appears to be in greyscale, it is not yet final. Ping Nina.
+  - _**Styleguide**_ has within it 2 nav sections: _Colors & Text_, and _Components_. This nav is to the far left of the screen, at the top.
+    - Components has yet to be fleshed-out. _Nina is working on this._
+    - Colors & Text remains very crude and is somewhat out of date. _Nina is working on this._
+
+
 
 ### Global Standards
 **Typography**
-![Montserrat + SourceSansPro](https://drive.google.com/open?id=1iTXSri008iLOfom7Ob1dKxzUFR0rOSjE)
-
 The two fonts used in the client are [**Montserrat**](https://fonts.google.com/specimen/Montserrat) and [**Source Sans Pro**](https://fonts.google.com/specimen/Source+Sans+Pro), both by Google Fonts.
+![Montserrat + SourceSansPro](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/Screenshot%202019-04-16%2014.05.22.png)
   - Both are open sourced via a libre license, the [SIL Open Font License](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL_web)
   - All text in the client is styled with a font-family, font-weight, character-spacing, line-spacing, and padding.
-  - The strong and italic attributes for text decoration are to be avoided.
-    - italic font variants should be used, wherever possible.
+  - QT rendering of `strong` and `italic` styling as text decoration are to be avoided.
+    - Both font families have unique italic fonts, and a variety of font weights. 
+    - In each instance of bolding, a unique weight has been specified; pls to look-up on the mockup's CSS in Zeplin
 
 ## Interactivity 
+_Section TBD. Nina will place links to prototype bits here, with additional instructions/relevance on each._
