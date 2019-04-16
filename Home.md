@@ -3,9 +3,9 @@ Welcome to the securedrop-client wiki! This wiki is used for developer resources
 You will find here:
 * [[Test plan]] - test plans for pre-release QA
 * [[Demos]] - a place to show off the progress of the client as it's being developed
+* [[Styleguide]] - there's a font, a color, a placement spec, a behavior spec, and SO MUCH MORE, for that!
 
 Please visit the [UX wiki](https://github.com/freedomofpress/securedrop-ux/wiki) for:
-* [UX Styles](https://scene.zeplin.io/project/5c807ea562f734bd2756b243)
 * [UX Project Board](https://github.com/freedomofpress/securedrop-ux/projects/3)
 
 Please visit [SecureDrop wiki](https://github.com/freedomofpress/securedrop/wiki) for:
