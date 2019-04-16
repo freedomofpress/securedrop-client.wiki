@@ -20,8 +20,8 @@ Zeplin is a utility Nina is using as the canonical reference for _styling_. [Thi
     - Click on any object within a mockup, and its CSS displays in a far-right column.
     - If something appears to be in greyscale, it is not yet final. Ping Nina.
   - _**Styleguide**_ has within it 2 nav sections: _Colors & Text_, and _Components_. This nav is to the far left of the screen, at the top.
-    - Components has yet to be fleshed-out. _Nina is working on this._
-    - Colors & Text remains very crude and is somewhat out of date. _Nina is working on this._
+    - _**Components**_ has yet to be fleshed-out. _Nina is working on this._
+    - _**Colors & Text**_ remains very crude and is somewhat out of date. _Nina is working on this._
 
 
 
@@ -35,5 +35,5 @@ The two fonts used in the client are [**Montserrat**](https://fonts.google.com/s
     - Both font families have unique italic fonts, and a variety of font weights. 
     - In each instance of bolding, a unique weight has been specified; pls to look-up on the mockup's CSS in Zeplin
 
-## Interactivity 
+## Behavior Reference 
 _Section TBD. Nina will place links to prototype bits here, with additional instructions/relevance on each._
