@@ -1,12 +1,15 @@
-## Intro
+### Welcome!
 Nina and Allie have split communicating about UX into two segments: _Styling_ and _Behavior_. 
 _Styling_ references visual design things, whereas _behavior_ references interactivity. Between the two, are "States." 
 
 We have also split the UI into various named components and sections. [A quick guide](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c) to some of that.
 
-Zeplin is a utility Nina is using as the canonical reference for _styling_. [This is a nice page](https://zeplin.io/why-zeplin) to learn a little more about what it offers, and how to use it. Zeplin does not however, offer behavioral specs. Links to prototypes with associated notes will be listed, below
+Zeplin is a utility Nina is using as the canonical reference for _styling_. [This is a nice page](https://zeplin.io/why-zeplin) to learn a little more about what it offers, and how to use it. Zeplin does not however, offer behavioral specs. Links to prototypes with associated notes will be listed, below.
+
+---
 
 ## Styling
+### Getting Started
 - All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo
 - [Public Zeplin link](https://scene.zeplin.io/project/5c807ea562f734bd2756b243) 
   - For a very high-overview quick-reference on global color and text styles.
@@ -35,5 +38,5 @@ The two fonts used in the client are [**Montserrat**](https://fonts.google.com/s
     - Both font families have unique italic fonts, and a variety of font weights. 
     - In each instance of bolding, a unique weight has been specified; pls to look-up on the mockup's CSS in Zeplin
 
-## Behavior Reference 
+## Behavior 
 _Section TBD. Nina will place links to prototype bits here, with additional instructions/relevance on each._
