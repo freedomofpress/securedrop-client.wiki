@@ -9,6 +9,7 @@ Welcome to the securedrop-client wiki! This wiki is used for developer resources
 
 ### Please visit the [UX wiki](https://github.com/freedomofpress/securedrop-ux/wiki) for:
 * [UX Project Board](https://github.com/freedomofpress/securedrop-ux/projects/3)
+* [Meetings Archive](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings) to see artifacts shared and notes from ux design reviews (many of which are focused on Client things).
 
 ### Please visit [SecureDrop wiki](https://github.com/freedomofpress/securedrop/wiki) for:
 * [Development Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap) - for concise information about coming releases and prototyping work
