@@ -4,8 +4,6 @@ _Styling_ references visual design things, whereas _behavior_ references interac
 
 We have also split the UI into various named components and sections. [A quick guide](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c) to some of that.
 
-[Zeplin](https://zeplin.io/why-zeplin) is a utility Nina is using as the canonical reference for _styling_. Zeplin does not however, offer _behavioral_ specs. Yes, they spell their f*ing name confusingly. Links to semi-interactive prototypes done through the utility Invision will be listed, below. If you are interested in contributing to the UX _design_ of the Client (and/or to the Client's Zeplin) please reach out to Nina.
-
 ---
 
 ## Styling
