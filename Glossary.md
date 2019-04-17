@@ -21,7 +21,7 @@ A cloud service used by designers, to easily make clickable prototypes from Sket
 ## UI Things
 [Reference this page](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c) for areas of the UI mapped-out by name.
 
-**Authentication Widget:** The fully clickable & combined elements of an ID Badge, the user's name, and a downward arrow. In its "Opened" state it will offer users the opportunity to Sign Out. In future releases it will extend to include the user's account profile information. [See area on this page].(https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c)
+**Authentication Widget:** The fully clickable & combined elements of an ID Badge, the user's name, and a downward arrow. In its "Opened" state it will offer users the opportunity to Sign Out. In future releases it will extend to include the user's account profile information. [See area on this page](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c)
 
 **Files Pane:** [See area on this page](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c)
 
@@ -59,16 +59,17 @@ A cloud service used by designers, to easily make clickable prototypes from Sket
 
 **Interaction Design:** The design discipline of how to navigate users through a clickable experience.
 
-**Content Inventory:** —tbd—
+**Content Inventory:** An issue page in the UX repo, with a table that has all SVG gradients and artwork.
 
+---
 _Things out of scope for Beta, but in backlog items and some wireframes_
 
-Briefcase: 
+**Briefcase:** The basic concept of a shopping cart interaction, but without the twinge of capitalism. The Briefcase (akin to a Cart) is a collapsible pane in that sits along the right side of the Conversation Pane, and functions as a staging-area of files to batch-export. 
 
-Error Queue: 
+**Error Queue:** A persistent status indication at far-right of the Top Pane, to let users know if/how-many logjammed/pending errors there might be. Currently shown in some mockups as a pink hexagon with an exclamation point in the middle, and a numeral to the side.
 
-Activity Pane: 
+**Activity Pane:** A pane that can display in an elegant, relevant, and usable fashion, all Client activity to any user. Button would be the backwards-refresh type arrow thingy, but as a hexagon and with clock hands in the middle.
 
-Trash/Destroy Flow: 
+**Trash/Destroy Flow:** Someday there might be a "Trash" step to triage deletion. TBD.
 
 
