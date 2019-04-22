@@ -1,6 +1,14 @@
-This is an opinionated glossary of terms developed by the SecureDrop team.
+This is a glossary of terms developed by the SecureDrop team.
 
 ---
+
+## Login Dialog
+
+The login dialog is a `QDialog` modal dialog that allows the user to either log into the client or view it in offline mode. For more info, see https://doc.qt.io/qt-5/qdialog.html#details.
+
+## Offline Mode
+
+Offline mode is a way for users to run the client without signing in. The user can view and interact with the client, but certain functionality that would require a network and/or authentication is disabled.
 
 ## UX Styleguide
 
