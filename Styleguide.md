@@ -2,12 +2,34 @@
 We have split communicating about UX into two segments: _Styling_ and _Behavior_. 
 _Styling_ references visual design things, whereas _behavior_ references interactivity. Between the two, are _states_. 
 
-We have also split the UI into various named components and sections. [A quick guide](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c) to some of that.
+We have also split the UI into [various named components and sections. A quick guide](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c) to some of that. New to working on the Client? Hooray! Read a bit about [how we're working with Zeplin](https://github.com/freedomofpress/securedrop-client/wiki/Styleguide/_edit#getting-started-w-zeplin), a collaboration utility for Sketch. CSS specs and mockups can be found, there. I know, they spell it wrong.
 
 ---
 
 ## Styling
-### Getting Started
+### Placed art
+[**»» Content Inventory ««**](https://github.com/freedomofpress/securedrop-ux/issues/17) 
+
+_^ If an icon, gradient, or other piece of artwork is not found at the linked page, please ping Nina._
+
+### Color
+A broad spectrum of hex values are used to bring color into the Client. Below is the palette of targeted colors; however, it is important to note that per [Joseph Albers' observed behavior of color in context](https://albersfoundation.org/teaching/josef-albers/interaction-of-color/publications/#slide6)—many colors have been spec'd to adjust an instance's necessitated hex value, to attain the perceived target. Likewise, some elements are an alpha value of a color that may not be obvious. TL;DR, please follow the CSS values shown in Zeplin—and when in doubt, ask. :)
+![Client Palette](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/CoreColours.png)
+
+**Typography**
+The two fonts used in the client are [**Montserrat**](https://fonts.google.com/specimen/Montserrat) and [**Source Sans Pro**](https://fonts.google.com/specimen/Source+Sans+Pro)
+![Montserrat + SourceSansPro](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/Screenshot%202019-04-16%2014.05.22.png)
+  - Both are open sourced to the [SIL Open Font License](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL_web), via Google Fonts.
+  - All text in the client is styled with a unique `color`, `size` `font-family`, `font-weight`, `character-spacing`, `line-spacing`, `margins`, and `padding`. We've been told the UX Kid™ is rather fussy wrt well implemented typography.
+    - There are many grays, and many font weights. This is to distinguish subtle UI hierarchies, for usability. Some of these details may not seem that significant, though it is expected that when in use, they will help ease the cognitive burden of things.
+  - QT rendering of `strong` and `italic` styling as text decoration are to be avoided.
+    - Both font families have unique italic fonts, and a variety of font weights. 
+    - In each instance of bolding, a unique weight has been specified; pls to look-up on the mockup's CSS in Zeplin
+
+## Behavior 
+_Section TBD. Nina will place links to prototype bits here, with additional instructions/relevance on each._
+
+## Getting Started w/ Zeplin
 - All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo.
    - Zeplin _does_ technically offer the option to download vector or raster format elements mockups in it. Pls to not use!
    - Because the mockups may have inconsistencies in elements across different pages, please _**do not**_ pull SVGs from Zeplin.
@@ -25,23 +47,3 @@ We have also split the UI into various named components and sections. [A quick g
   - _**Styleguide**_ has within it 2 nav sections: _Colors & Text_, and _Components_. This nav is to the far left of the screen, at the top.
     - **Components:** [Source List Items](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3e412b94a0d6c24d853d4), [Messaging](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3e3ff8b71d8495ae0cfe4), [Main Panes](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3e427ea78dc066b00825b), and [Conversation Pane items](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3f5af7ad7e610e236ba58) are all spec'd out, here.
     - **Colors & Text** remains very crude and is somewhat out of date. _Nina is working on this._
-
-
-
-### Global Standards
-**Color**
-A broad spectrum of hex values are used to bring color into the Client. Below is the palette of targeted colors; however, it is important to note that per [Joseph Albers' observed behavior of color in context](https://albersfoundation.org/teaching/josef-albers/interaction-of-color/publications/#slide6)—many colors have been spec'd to adjust an instance's necessitated hex value, to attain the perceived target. Likewise, some elements are an alpha value of a color that may not be obvious. TL;DR, please follow the CSS values shown in Zeplin—and when in doubt, ask. :)
-![Client Palette](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/CoreColours.png)
-
-**Typography**
-The two fonts used in the client are [**Montserrat**](https://fonts.google.com/specimen/Montserrat) and [**Source Sans Pro**](https://fonts.google.com/specimen/Source+Sans+Pro)
-![Montserrat + SourceSansPro](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/Screenshot%202019-04-16%2014.05.22.png)
-  - Both are open sourced to the [SIL Open Font License](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL_web), via Google Fonts.
-  - All text in the client is styled with a unique `color`, `size` `font-family`, `font-weight`, `character-spacing`, `line-spacing`, `margins`, and `padding`. We've been told the UX Kid™ is rather fussy wrt well implemented typography.
-    - There are many grays, and many font weights. This is to distinguish subtle UI hierarchies, for usability. Some of these details may not seem that significant, though it is expected that when in use, they will help ease the cognitive burden of things.
-  - QT rendering of `strong` and `italic` styling as text decoration are to be avoided.
-    - Both font families have unique italic fonts, and a variety of font weights. 
-    - In each instance of bolding, a unique weight has been specified; pls to look-up on the mockup's CSS in Zeplin
-
-## Behavior 
-_Section TBD. Nina will place links to prototype bits here, with additional instructions/relevance on each._
