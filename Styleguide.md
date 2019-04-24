@@ -29,6 +29,9 @@ We have also split the UI into various named components and sections. [A quick g
 
 
 ### Global Standards
+**Colour**
+As is the case in most digital experiences, a broad spectrum of hex values are used to bring color into the Client. Below is the palette of targeted colors, however it is important to note that per [Joseph Albers' observed behavior of color in context](https://albersfoundation.org/teaching/josef-albers/interaction-of-color/publications/#slide6)—many colors have been spec'd to adjust an instance's necessitated hex value, to attain the perceived target. TL;DR, please follow values shown in Zeplin—and when in doubt, ask. :)
+
 **Typography**
 The two fonts used in the client are [**Montserrat**](https://fonts.google.com/specimen/Montserrat) and [**Source Sans Pro**](https://fonts.google.com/specimen/Source+Sans+Pro)
 ![Montserrat + SourceSansPro](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/Screenshot%202019-04-16%2014.05.22.png)
