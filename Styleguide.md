@@ -2,7 +2,7 @@
 We have split communicating about UX for the Qubes Workstation Client into two segments: _Styling_ and _Behavior_. 
 _Styling_ references visual design things, whereas _behavior_ references interactivity. Between the two, are _states_. 
 
-We have also split the UI into [various named components and sections. A quick guide](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c) to some of that. New to working on the Client? Hooray! Read a bit about [how we're working with Zeplin](https://github.com/freedomofpress/securedrop-client/wiki/Styleguide/_edit#getting-started-w-zeplin), a collaboration utility for Sketch. CSS specs and mockups can be found, there. I know, they spell it wrong.
+We have also split the UI into [various named components and sections.](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c). New to working on the Client? Hooray! Read a bit about [how we're working with Zeplin](https://github.com/freedomofpress/securedrop-client/wiki/Styleguide#getting-started-w-zeplin), a collaboration utility for Sketch. CSS specs and mockups can be found, there. I know, they spell it wrong.
 
 ---
 
