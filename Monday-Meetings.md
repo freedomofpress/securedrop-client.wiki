@@ -10,11 +10,12 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 - **Login from Offline mode**
   - Nina has mockups
   - Network Activity, small part of this
-- How we want to display dates, times, and timestamps: https://github.com/freedomofpress/securedrop-client/issues/331
-- Formalizing the aspect ratio of our SVGs: https://github.com/freedomofpress/securedrop-client/issues/333
-- Strange repainting behavior: https://github.com/freedomofpress/securedrop-client/issues/332
-- Timeouts are too short for API calls and how this effects UX and whether or not it needs to be done for Beta: https://github.com/freedomofpress/securedrop-client/issues/326
-- Centering popups: https://github.com/freedomofpress/securedrop-client/issues/322
+- **Issue issues**
+  - How we want to display dates, times, and timestamps: https://github.com/freedomofpress/securedrop-client/issues/331
+  - Formalizing the aspect ratio of our SVGs: https://github.com/freedomofpress/securedrop-client/issues/333
+  - Strange repainting behavior: https://github.com/freedomofpress/securedrop-client/issues/332
+  - Timeouts are too short for API calls and how this effects UX and whether or not it needs to be done for Beta:    https://github.com/freedomofpress/securedrop-client/issues/326
+  - Centering popups: https://github.com/freedomofpress/securedrop-client/issues/322
 - **What to name this friggin' thing**
   - [AppName Lorem Ipsum](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5ca2a8fcfdfc71a25a1f573c) is currently a placeholder...
   - Motivation: SecureDrop is the name of the broader product ecosystem. For at least the first year of the Client's deployment, will be it—and the web UI. Then there's the Client UI, 2 servers, a Tails stick, the user's Safe USB tranfer stick, possibly 2 Journalist laptops... and things can (or, will) get messy. For documentation & support conversation needs, and to facilitate user-facing UI messages that speak to client-specific issues in the first person, it is the user-centric recommendation to name the Client something specific, memorable, free of techy-jargon (which _Client_ is), intuitive, while also not being a distraction from the SD Brand.
