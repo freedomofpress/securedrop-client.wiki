@@ -1,4 +1,6 @@
-Each Monday, the Client team meets for half an hour to discuss allthings to do with crafting this new application from scratch: Queue design, UX design, resourcing needs—anything! Nominations for what to discuss in the next such meeting, may be listed below.
+Each Monday, the Client team meets for half an hour to discuss allthings to do with crafting this new application from scratch: Queue design, UX design, resourcing needs—anything! 
+
+_Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
 ## 29 Apr 2019
 - Default selection-state between the Source List and the Messaging Pane, when the client is opened
