@@ -8,7 +8,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
   - Ok, so then how to do for Offline Mode?
     - ^ ...is why early mockups had user-ed content in the Convo pane, but users found that confusing.
 - **Login from Offline mode**
-  - Nina has mockups
+  - Nina has [mockups](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5cbe56af0d68b84bd6c92416)
   - Network Activity, small part of this
 - **How do we want to display dates, times, and timestamps?**
   - https://github.com/freedomofpress/securedrop-client/issues/331
