@@ -10,12 +10,14 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 - **Login from Offline mode**
   - Nina has mockups
   - Network Activity, small part of this
-- **Issue issues**
-  - How we want to display dates, times, and timestamps: https://github.com/freedomofpress/securedrop-client/issues/331
-  - Formalizing the aspect ratio of our SVGs: https://github.com/freedomofpress/securedrop-client/issues/333
-  - Strange repainting behavior: https://github.com/freedomofpress/securedrop-client/issues/332
-  - Timeouts are too short for API calls and how this effects UX and whether or not it needs to be done for Beta:    https://github.com/freedomofpress/securedrop-client/issues/326
-  - Centering popups: https://github.com/freedomofpress/securedrop-client/issues/322
+- **How do we want to display dates, times, and timestamps?**
+  - https://github.com/freedomofpress/securedrop-client/issues/331
+- **Strange repainting behavior - do we need to start with a conversation selected?**
+  - https://github.com/freedomofpress/securedrop-client/issues/332
+- **Timeouts are too short for API calls**
+  - https://github.com/freedomofpress/securedrop-client/issues/326
+- **Should we center all popups**
+  - https://github.com/freedomofpress/securedrop-client/issues/322
 
 
 ## Archives
