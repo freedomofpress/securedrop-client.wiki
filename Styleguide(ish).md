@@ -54,6 +54,24 @@ Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and 
 - Repeat above steps within Benign Artichoke and Cuddly Antelope to re-populate Briefcase to contain 3 files
 - Click "Export Files"
 - Click pink-arrows to step-through stills that speak to anticipated activities via user feedback in UI
+- Concepts demonstrated in this Invision prototype:
+  - Toggling of _Briefcase_ pane with button in Top Bar
+  - The "Add" button is greyed-out as disabled, upon each file being added
+  - _Briefcase_ widget in the Top Bar reflecting the number of items queued for Export
+  - Option to remove files from _Briefcase_, contextually, in each Source's File panel
+  - Delete functionality implied (but not executable) from the _Briefcase_ pane
+  - What the _Briefcase_ pane looks like, when the authenticated user has... 
+    - ...not yet used Briefcase in the current session
+      - Dummy hyperlinks here assume there might be nifty documentation to link-out to
+    - ...already executed one Export in the current session
+    - ...populated the _Briefcase_, both before and after the first Export of the session
+    - ...hit the Export button, and Things Are Happening!
+      - How the widget's styling reflects the Active State, too.
+  - Not prototyped
+    - What error messaging might look like
+    - What exactly the opening of a new disposable-VM might look like
+      - Custom/discernible name option?
+      - Same VM for all exports, or would it need to be new ones for each export?
 ---
 
 ## Getting Started w/ Zeplin
