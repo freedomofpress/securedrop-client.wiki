@@ -35,8 +35,8 @@ TL;DR: please carefully follow the click-through instructions listed with each p
  
 ---
 
-### Export
-Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and then the _impose device attachment onto our poor users_ implementation more likely to happen for Beta. Another alternative, will be auto-attaching devices to the [SD-workstation] VM—which may be experience-fudged by the second prototype. Briefcase is our GA preference, tho, as we anticipate a multi-file experience akin to a shopping cart to better meet user needs, than the tedium of navigating menus/dialogs for each exported file.
+### Export 
+Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and a possible alternative to make Beta simpler to get out the door. See the Project Page
 
 #### Briefcase · [Invision Link](https://invis.io/E7QW28V9HCU#/350508109_Export_Begin_Closed)
 - General
@@ -54,27 +54,6 @@ Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and 
 - Repeat above steps within Benign Artichoke and Cuddly Antelope to re-populate Briefcase to contain 3 files
 - Click "Export Files"
 - Click pink-arrows to step-through stills that speak to anticipated activities via user feedback in UI
-
-#### Prompt to guide user attachment of drive · [Invision Prototype](https://projects.invisionapp.com/prototype/DownloadAnimations2-cjsdq65vv000lb50163y2hf5k/play/07527164)
-- General
-  - This is a VERY old prototype, and its size was optimised to facilitate remote user testing
-  - The content on the overlay-guide panel was iterated on 3x, following clear feedback from users in testing.
-    - The overlay panel itself may be styled a touch different to align it with the visual design, but the instructional graphics and written content would remain the same.
-  - When you see a bright yellow rectangle with a pink arrow over it, click on it—and you will see animation(s) fudged.
-- Begin: Within _benign artichoke_...
-  - Click: "Export" on file wrapper.jpg
-    - Prototype assumes user has not already attached a device, and that Qubes cannot auto-attach devices to disp-VMs.
-    - If in fact Qubes will be able to attach devices automagically, then the dialog on this screen will appear w/o the attachment messaging bubble(s) in the background. 
-  - Click: "Show Me How" (assuming you want to endeavor the not-automatic-attachment flow)
-    - Follow instructions
-    - Note: It has been noted that the instructions incorrectly advise the user must click on the "+" when in fact the whole bar is acceptable to get the same results. Instructions wd be updated, accordingly.
-  - Click: Qubes' attachment widget
-  - Click: Sys-USB 2-3: SAFE USB-04
-  - Click: sd-workstation (once or twice—until the yellow box w/ pink circle appears)
-  - Click: yellow box w/ pink circle, 'till it disappears
-  - Leave "Encryption" option unchecked (because that functionality will be reserved for Qubes FileManager in preferred _Briefcase_ flow) and click "Export"
-  - Click through yellow rectangle arrows, to see UI messaging to user as export happens
-
 
 ## Getting Started w/ Zeplin
 - All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo.
