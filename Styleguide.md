@@ -27,7 +27,31 @@ The two fonts used in the client are [**Montserrat**](https://fonts.google.com/s
     - In each instance of bolding, a unique weight has been specified; pls to look-up on the mockup's CSS in Zeplin
 
 ## Behavior 
-_Section TBD. Nina will place links to prototype bits here, with additional instructions/relevance on each._
+> <details><summary>About <em>Behavior</em> section</summary>
+> Behavior is spec'd in two ways: through Gherkin blabs pasted into GH issues, and through interactive prototypes. Invision is what is used for most prototypes, but Studio is used for a few. Invision is a utility that enables designers to export our wireframes from Sketch, as clickable/navigable artifacts. Which is great! But, all "states" are fudged as static screens that need to be navigated to... and other limitations. Hence, they look shiney/pretty, but are very limited. 
+> </details>
+
+TL;DR: please carefully follow the click-through instructions listed with each prototype! 
+---
+### Export
+Currently there are 2 solutions for Export; our preferred _Briefcase _flow, and then a wizard-guided implementation more likely to happen for Beta.
+
+#### Briefcase · [Invision Link](https://invis.io/E7QW28V9HCU#/350508109_Export_Begin_Closed)
+- General
+  - Mind the tiny pink-arrows at the very top left and right of each screen's desktop
+  - The whole prototype may be navigated with these, or with on-screen items (see below clickthru)
+  - At any point within this prototype, you may click on the _Briefcase_ files/icon lockup in the Top Bar, or on the Briefcase Pane's "Close" button, to hide/show its pane.
+- Begin: Within _Benign Artichoke_
+  - Add grinder.mov
+  - Add transcript.doc
+- Select: _Cuddly Antelope_
+  - Add file
+- Select: _Benign Artichoke_
+- Remove files
+  - Note: Briefcase incorrectly shows count of files at this point to be empty; functionally w/in this prototype, clicking on "Remove" just kicks you back to the first screen.
+- Repeat above steps within Benign Artichoke and Cuddly Antelope to re-populate Briefcase to contain 3 files
+- Click "Export Files"
+- Click pink-arrows to step-through stills that speak to anticipated activities via user feedback in UI
 
 ## Getting Started w/ Zeplin
 - All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo.
