@@ -12,6 +12,8 @@ New to working on the Client? Hooray! Read a bit about [how we're working with Z
 ### Placed art
 [**»» Content Inventory ««**](https://github.com/freedomofpress/securedrop-ux/issues/17) 
 
+Also: Peter Collingridge's [SVG Optimiser](https://petercollingridge.appspot.com/svg-optimiser) (nina's fav!)
+
 ### Color
 A broad spectrum of hex values are used to bring color into the Client. Below is the palette of targeted colors. What's up with the tertiary hues? See [Joseph Albers' observed behavior of color in context](https://albersfoundation.org/teaching/josef-albers/interaction-of-color/publications/#slide6). TL;DR, please follow the CSS values shown in Zeplin—and when in doubt, ask. :)
 ![Client Palette](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/CoreColours.png)
