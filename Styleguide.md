@@ -13,7 +13,7 @@ New to working on the Client? Hooray! Read a bit about [how we're working with Z
 [**»» Content Inventory ««**](https://github.com/freedomofpress/securedrop-ux/issues/17) 
 
 ### Color
-A broad spectrum of hex values are used to bring color into the Client. Below is the palette of targeted colors. What's up with the tertiary huses? See [Joseph Albers' observed behavior of color in context](https://albersfoundation.org/teaching/josef-albers/interaction-of-color/publications/#slide6). TL;DR, please follow the CSS values shown in Zeplin—and when in doubt, ask. :)
+A broad spectrum of hex values are used to bring color into the Client. Below is the palette of targeted colors. What's up with the tertiary hues? See [Joseph Albers' observed behavior of color in context](https://albersfoundation.org/teaching/josef-albers/interaction-of-color/publications/#slide6). TL;DR, please follow the CSS values shown in Zeplin—and when in doubt, ask. :)
 ![Client Palette](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/CoreColours.png)
 
 **Typography**
@@ -31,17 +31,19 @@ The two fonts used in the client are [**Montserrat**](https://fonts.google.com/s
 > Behavior is spec'd in two ways: through Gherkin blabs pasted into GH issues, and through interactive prototypes. Invision is what is used for most prototypes, but Studio is used for a few. Invision is a utility that enables designers to export our wireframes from Sketch, as clickable/navigable artifacts. Which is great! But, all "states" are fudged as static screens that need to be navigated to... and other limitations. Hence, they look shiney/pretty, but are very limited. 
 > </details>
 
-TL;DR: please carefully follow the click-through instructions listed with each prototype! 
+TL;DR: please carefully follow the click-through instructions listed with each prototype!
+ 
 ---
+
 ### Export
-Currently there are 2 solutions for Export; our preferred _Briefcase _flow, and then a wizard-guided implementation more likely to happen for Beta.
+Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and then the _impose device attachment onto our poor users_ implementation more likely to happen for Beta. Another alternative, will be auto-attaching devices to the [SD-workstation] VM—which may be experience-fudged by the second prototype. Briefcase is our GA preference, tho, as we anticipate a multi-file experience akin to a shopping cart to better meet user needs, than the tedium of navigating menus/dialogs for each exported file.
 
 #### Briefcase · [Invision Link](https://invis.io/E7QW28V9HCU#/350508109_Export_Begin_Closed)
 - General
   - Mind the tiny pink-arrows at the very top left and right of each screen's desktop
   - The whole prototype may be navigated with these, or with on-screen items (see below clickthru)
   - At any point within this prototype, you may click on the _Briefcase_ files/icon lockup in the Top Bar, or on the Briefcase Pane's "Close" button, to hide/show its pane.
-- Begin: Within _Benign Artichoke_
+- Begin: Within _Benign Artichoke_...
   - Add grinder.mov
   - Add transcript.doc
 - Select: _Cuddly Antelope_
@@ -52,6 +54,27 @@ Currently there are 2 solutions for Export; our preferred _Briefcase _flow, and 
 - Repeat above steps within Benign Artichoke and Cuddly Antelope to re-populate Briefcase to contain 3 files
 - Click "Export Files"
 - Click pink-arrows to step-through stills that speak to anticipated activities via user feedback in UI
+
+#### Prompt to guide user attachment of drive · [Invision Prototype](https://projects.invisionapp.com/prototype/DownloadAnimations2-cjsdq65vv000lb50163y2hf5k/play/07527164)
+- General
+  - This is a VERY old prototype, and its size was optimised to facilitate remote user testing
+  - The content on the overlay-guide panel was iterated on 3x, following clear feedback from users in testing.
+    - The overlay panel itself may be styled a touch different to align it with the visual design, but the instructional graphics and written content would remain the same.
+  - When you see a bright yellow rectangle with a pink arrow over it, click on it—and you will see animation(s) fudged.
+- Begin: Within _benign artichoke_...
+  - Click: "Export" on file wrapper.jpg
+    - Prototype assumes user has not already attached a device, and that Qubes cannot auto-attach devices to disp-VMs.
+    - If in fact Qubes will be able to attach devices automagically, then the dialog on this screen will appear w/o the attachment messaging bubble(s) in the background. 
+  - Click: "Show Me How" (assuming you want to endeavor the not-automatic-attachment flow)
+    - Follow instructions
+    - Note: It has been noted that the instructions incorrectly advise the user must click on the "+" when in fact the whole bar is acceptable to get the same results. Instructions wd be updated, accordingly.
+  - Click: Qubes' attachment widget
+  - Click: Sys-USB 2-3: SAFE USB-04
+  - Click: sd-workstation (once or twice—until the yellow box w/ pink circle appears)
+  - Click: yellow box w/ pink circle, 'till it disappears
+  - Leave "Encryption" option unchecked (because that functionality will be reserved for Qubes FileManager in preferred _Briefcase_ flow) and click "Export"
+  - Click through yellow rectangle arrows, to see UI messaging to user as export happens
+
 
 ## Getting Started w/ Zeplin
 - All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo.
