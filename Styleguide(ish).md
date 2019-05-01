@@ -36,7 +36,7 @@ TL;DR: please carefully follow the click-through instructions listed with each p
 > </details>
 
 ### Export Functionality
-Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and a possible [alternative to make Beta simpler](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation#production-outputs--feature-prototypes) to get out the door. See the Project Page
+Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and a possible [alternative to make Beta simpler](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation#production-outputs--feature-prototypes) to get out the door. See its prototype/synopsis at the linked page.
 
 #### Briefcase · [Invision Link](https://invis.io/E7QW28V9HCU#/350508109_Export_Begin_Closed)
 - General
