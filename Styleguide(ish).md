@@ -75,10 +75,10 @@ Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and 
 ---
 
 ## Getting Started w/ Zeplin
-- Zeplin and Sketch are both is a relatively new products, young in their product maturity. Therefore, both have a few shortcomings. Hence, a few little process hacks—such as this one. Please **only reference a styling attribute as the canonical source of truth on a mockup, if that attribute's category is tagged to the screen**. Example: [This Screen](https://zpl.io/bWNj4ex) carries the tags Text Styles and Color. Therefore, its elements may be referenced as source-of-truth/canonical for those things. Need to work on the Client's grid in QT? That screen will not work. However, [this other one](https://zpl.io/V4OMBzy), will—but you should not use it as a canonical reference for text styles or color. Make sense? If not, ask Allie or Nina. 
-- All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo.
-   - Zeplin _does_ technically offer the option to download vector or raster format elements mockups in it. Pls to not use!
-   - Because the mockups may have inconsistencies in elements across different pages, please _**do not**_ pull SVGs from Zeplin.
+- Zeplin and Sketch are both is a relatively new products, young in their product maturity. Therefore, both have a few shortcomings. Hence, a few little process hacks. 
+  - Please **only reference a styling attribute as the canonical source of truth on a mockup, if that attribute's category is tagged to the screen**. Example: [This Screen](https://zpl.io/bWNj4ex) carries the tags Text Styles and Color. Therefore, its elements may be referenced as source-of-truth/canonical for those things. Need to work on the Client's grid in QT? That screen will not work. However, [this other one](https://zpl.io/V4OMBzy), will—but you should not use it as a canonical reference for text styles or color. Make sense? If not, ask Allie or Nina. 
+  - All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo.
+    - Zeplin _does_ technically offer the option to download vector or raster format elements mockups in it. Pls to not use!
 - [Public Zeplin link](https://scene.zeplin.io/project/5c807ea562f734bd2756b243) 
   - For a very high-overview quick-reference on global color and text styles.
   - Mockups can be viewed and zoomed-into from this link, but no CSS values are available, here.
