@@ -75,7 +75,7 @@ Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and 
 ---
 
 ## Getting Started w/ Zeplin
-- Zeplin and Sketch are both is a relatively new products, young in their product maturity. Therefore, both have a few shortcomings. Hence, a few little process hacks. 
+- Zeplin and Sketch are both relatively new products, young in their product maturity. Therefore, both have a few shortcomings—yet both remain the best to facilitate communicating CSS and pixel-perfect positioning needs, between devs and designers. Hence, a few little process hacks. 
   - Please **only reference a styling attribute as the canonical source of truth on a mockup, if that attribute's category is tagged to the screen**. Example: [This Screen](https://zpl.io/bWNj4ex) carries the tags Text Styles and Color. Therefore, its elements may be referenced as source-of-truth/canonical for those things. Need to work on the Client's grid in QT? That screen will not work. However, [this other one](https://zpl.io/V4OMBzy), will—but you should not use it as a canonical reference for text styles or color. Make sense? If not, ask Allie or Nina. 
   - All **SVG Assets** [are in this issue](https://github.com/freedomofpress/securedrop-ux/issues/17) in the UX repo.
     - Zeplin _does_ technically offer the option to download vector or raster format elements mockups in it. Pls to not use!
@@ -93,3 +93,10 @@ Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and 
   - _**Styleguide**_ has within it 2 nav sections: _Colors & Text_, and _Components_. This nav is to the far left of the screen, at the top.
     - **Components:** [Source List Items](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3e412b94a0d6c24d853d4), [Messaging](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3e3ff8b71d8495ae0cfe4), [Main Panes](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3e427ea78dc066b00825b), and [Conversation Pane items](https://app.zeplin.io/project/5c807ea562f734bd2756b243/styleguide/components?cseid=5ca3f5af7ad7e610e236ba58) are all spec'd out, here.
     - **Colors & Text** remains very crude and is somewhat out of date. _Nina is working on this._
+- **Tags!** There are many...
+  - `Preliminary` Means, just that—and to code at your own risk of needing to make updates, later, as things may change.
+     - Anything could be preliminary: color, typography, layout, specific verbiage, or the concept as a whole. Best to ping nina to check first.
+  - `PostBeta` means that if we're not actively in Beta, don't pay attention to this mockup—cuz it's got things in it that are out of scope for Beta.
+  - `offline` means that all attributes of a screen reflect state-changes for when the Client is offline. Namely the gradient on the top bar, the Auth Widget, and the Reply Box change, and ideally the timestamp will pull from a different library to be formatted differently. The ability to download files from the server will also change, and static text changes in the files pane will reflect that.
+  - `ActiveState` is one of the most under-utilized button states out there. It's important to tell the user "Hey, we're processing something... don't hit the button again, or freak-out that nothing's happening." More generally for this project however, any screens in Zeplin tagged with it will also reflect where a spinner may go, what guiding text there may be, etc. _Network Activity Indication_ has not yet been completed, so that is not currently (10 May) reflected in what's on Zeplin.
+  - Still working on this section—got a tagging question? Ask nina. 😸 
