@@ -8,6 +8,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 - Post-PyCon catch-up
 - Next steps on queue implementation
 - "Empty screen" designs for when no source is selected - https://github.com/freedomofpress/securedrop-ux/issues/54
+- Moving timeouts from the client using `QTimer`s to the SDK using `requests` and `subprocess` based mechanisms
 
 ## 29 Apr 2019
 - **Default selection-state upon launch**, between the Source List and the Messaging Pane
