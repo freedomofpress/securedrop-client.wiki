@@ -2,6 +2,13 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+
+## 13 May 2019
+
+- Post-PyCon catch-up
+- Next steps on queue implementation
+- "Empty screen" designs for when no source is selected - https://github.com/freedomofpress/securedrop-ux/issues/54
+
 ## 29 Apr 2019
 - **Default selection-state upon launch**, between the Source List and the Messaging Pane
   - Nina nominates caching each user's states when they quit or close the app, and re-opening with those same choices
