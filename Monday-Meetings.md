@@ -6,6 +6,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 
 - Queue update
 - UX discussion of pending PRs
+- SecureDrop User Survey
 
 ## 13 May 2019
 
