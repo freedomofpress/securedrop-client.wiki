@@ -2,6 +2,10 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 20 May 2019
+
+- Queue update
+- UX discussion of pending PRs
 
 ## 13 May 2019
 
