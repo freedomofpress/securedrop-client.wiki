@@ -4,6 +4,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 
 ## 28 May 2019
 - Network/Reply Fail [iterative implementation](https://invis.io/KXS6I4C4QA2#/365077761_Reply_-_Composing) things
+  - Does not include login. When to implement network/connectivity issues for the user's first login, as that screen's design is so unlike the main window?
   - Analogous experiences
     - Facebag [did this](https://drive.google.com/open?id=1mkXy-njFwpUGPt60DRl9UfeuiKU3w606) to me today, when my connection dropped. As always, a real user's experience cannot ever be fully anticipated by the peeps behind an implementation's design—and hooboy, it peeved me off being locked-out from finishing the other tasks I was doing, on the page. As I thought about our users on the Workstation, it seemed like this is exactly when "Offline Mode" will be most useful to them... so planning how to elegantly transition into that after "x" amount of time
      - Slack [Queue wackery](https://drive.google.com/open?id=1ZcDy8az5Hd7O7TiClsrLHAgS6suyR-UV) mid-connection-loss
