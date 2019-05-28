@@ -3,6 +3,7 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
 ## 28 May 2019
+- [Timeline review](https://docs.google.com/spreadsheets/d/1cCPzwr70p_HZZroP3oNURsjRyzoVYsqU9aqc_mBWfwc/edit#gid=0)
 - Network/Reply Fail [iterative implementation](https://invis.io/KXS6I4C4QA2#/365077761_Reply_-_Composing) things
   - Does not include login. When to implement network/connectivity issues for the user's first login, as that screen's design is so unlike the main window?
   - Analogous experiences
