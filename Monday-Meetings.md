@@ -1,6 +1,12 @@
 Each Monday, the Client team meets for half an hour to discuss allthings to do with crafting this new application from scratch: Queue design, UX design, resourcing needs—anything! 
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
+## 03 Jun 2019
+- Moment of sad silence for Heartsucker's departure
+- Refresh widget active-state messaging
+  - This has been assumed by nina to be the primary means of communicating network activity to users—whether they invoke/click the button or not. How does the team feel about [these states](https://zpl.io/25JdBZe)? Allie has one fine animation now as the spinner, on an aside.
+  - nina would also like decisions from here to carry-over into the Empty state screens 
+    - nina will paste linx to those, here
 
 ## 28 May 2019
 - [Timeline review](https://docs.google.com/spreadsheets/d/1cCPzwr70p_HZZroP3oNURsjRyzoVYsqU9aqc_mBWfwc/edit#gid=0)
