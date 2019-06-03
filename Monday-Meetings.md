@@ -1,6 +1,9 @@
 Each Monday, the Client team meets for half an hour to discuss allthings to do with crafting this new application from scratch: Queue design, UX design, resourcing needs—anything! 
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
+## 10 Jun 2019 (omg, mid-year already!)
+- Discussion on [Empty state screens](https://app.zeplin.io/project/5c807ea562f734bd2756b243/dashboard?tag=EmptyState) that we didn't get to last week.
+
 ## 03 Jun 2019
 - Moment of sad silence for Heartsucker's departure
 - Refresh widget active-state messaging
