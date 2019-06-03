@@ -5,8 +5,8 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 - Moment of sad silence for Heartsucker's departure
 - Refresh widget active-state messaging
   - This has been assumed by nina to be the primary means of communicating network activity to users—whether they invoke/click the button or not. How does the team feel about [these states](https://zpl.io/25JdBZe)? Allie has one fine animation now as the spinner, on an aside.
-  - nina would also like decisions from here to carry-over into the Empty state screens 
-    - nina will paste linx to those, here
+  - nina would also like decisions from here to carry-over into the [Empty state screens](https://app.zeplin.io/project/5c807ea562f734bd2756b243/dashboard?tag=EmptyState) 
+
 
 ## 28 May 2019
 - [Timeline review](https://docs.google.com/spreadsheets/d/1cCPzwr70p_HZZroP3oNURsjRyzoVYsqU9aqc_mBWfwc/edit#gid=0)
