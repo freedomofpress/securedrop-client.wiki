@@ -4,6 +4,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 ## 10 Jun 2019 (omg, mid-year already!)
 - State of the queue
   - Persistence: a must-have feature? What does an MVP look like?
+- State of client release (blocking other critical work)
 - Discussion on [Empty state screens](https://app.zeplin.io/project/5c807ea562f734bd2756b243/dashboard?tag=EmptyState) that we didn't get to last week.
 
 ## 03 Jun 2019
