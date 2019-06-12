@@ -1,6 +1,11 @@
 Each Monday, the Client team meets for half an hour to discuss allthings to do with crafting this new application from scratch: Queue design, UX design, resourcing needs—anything! 
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
+
+## 24 Jun 2019
+
+- UX feedback: [Pre-beta design iteration on file presentation in client](https://github.com/freedomofpress/securedrop-ux/issues/55)
+
 ## 10 Jun 2019 (omg, mid-year already!)
 - State of the queue
   - Outstanding issues: Use queue for source deletion
