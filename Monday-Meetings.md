@@ -2,7 +2,7 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
-## 24 Jun 2019
+## 17 Jun 2019
 
 - UX feedback: [Pre-beta design iteration on file presentation in client](https://github.com/freedomofpress/securedrop-ux/issues/55)
 - What are the preconditions for the first user tests w/ the real client?
