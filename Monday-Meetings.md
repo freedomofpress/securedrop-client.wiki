@@ -8,8 +8,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
   - [Beta design iteration on file presentation in client](https://github.com/freedomofpress/securedrop-ux/issues/55)
   - [Beta export iteration](https://github.com/freedomofpress/securedrop-ux/issues/57)
 - What are the preconditions for the first user tests w/ the real client?
-- Focus areas in client dev between Kushal, Allie, Jen over next few weeks
-
+- Retry logic / refresh token discussion
 
 ## 10 Jun 2019 (omg, mid-year already!)
 - State of the queue
