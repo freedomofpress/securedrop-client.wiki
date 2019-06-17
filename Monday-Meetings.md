@@ -5,8 +5,8 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 ## 17 Jun 2019
 
 - UX feedback:
-  - [Pre-beta design iteration on file presentation in client](https://github.com/freedomofpress/securedrop-ux/issues/55)
-  - Pre-beta export iteration
+  - [Beta design iteration on file presentation in client](https://github.com/freedomofpress/securedrop-ux/issues/55)
+  - [Beta export iteration](https://meet.google.com/ekb-kkhf-mrk)
 - What are the preconditions for the first user tests w/ the real client?
 - Focus areas in client dev between Kushal, Allie, Jen over next few weeks
 
