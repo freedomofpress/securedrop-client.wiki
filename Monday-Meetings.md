@@ -2,7 +2,14 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
-## 24 Jun 2019
+## 1 Jul 2019
+
+- Localization planning
+   - Upcoming events to keep in mind: MozFest 21-27 Oct, IFF 2020
+   - Any face-to-face event should include demos of Qubes and the client
+   - Qubes localization (100K words) dwarfs anything we're doing
+   - For workstation & client, let's identify languages currently used in prod by SecureDrop instances
+   - L10nlab team may be able to contract with FPF on outreach effort, will do some cost estimates
 
 ## 17 Jun 2019
 
