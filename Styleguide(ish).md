@@ -36,13 +36,14 @@ TL;DR: please carefully follow the click-through instructions listed with each p
 > </details>
 
 ### Export Functionality
-section tbd, design near completion
+— section tbd, design near completion —
 
 ### Replies
-section tbd, design completed
+— section tbd, design completed —
 
 ### Network Failure
-section tbd, design completed
+— section tbd, design completed —
+
 ---
 
 ## Getting Started w/ Zeplin
