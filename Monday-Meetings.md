@@ -10,7 +10,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
    - Qubes localization (100K words) dwarfs anything we're doing
    - For workstation & client, let's identify languages currently used in prod by SecureDrop instances
    - L10nlab team may be able to contract with FPF on outreach effort, will do some cost estimates
-  - Kushal: Outreach to Fedora may be an option
+   - (Kushal:) Outreach to Fedora may be an option
 
 ## 17 Jun 2019
 
