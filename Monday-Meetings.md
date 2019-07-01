@@ -2,6 +2,11 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 15 Jul 2019
+
+- sqlite downgrades
+   - sqlite doesn't support `alter table drop column` so creating an sqlalchemy downgrade requires a workaround. It's pretty simple: use `batch_alter_table`. However, maybe it makes more sense to restore a backup, which can be more reliable and/or faster than to do a downgrade, depending on database size. The client's database might not ever be so large that performance is an issue, but we should add notes to our migration policy/ documenation in the client's README.md after discussing this further as a group.
+
 ## 1 Jul 2019
 
 - Localization planning
