@@ -36,42 +36,13 @@ TL;DR: please carefully follow the click-through instructions listed with each p
 > </details>
 
 ### Export Functionality
-Currently there are 2 solutions for Export; our preferred _Briefcase_ flow, and a possible [alternative to make Beta simpler](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation#production-outputs--feature-prototypes) to get out the door. See its prototype/synopsis at the linked page.
+section tbd, design near completion
 
-#### Briefcase · [Invision Link](https://invis.io/E7QW28V9HCU#/350508109_Export_Begin_Closed)
-- General
-  - Mind the tiny pink-arrows at the very top left and right of each screen's desktop
-  - The whole prototype may be navigated with these, or with on-screen items (see below clickthru)
-  - At any point within this prototype, you may click on the _Briefcase_ files/icon lockup in the Top Bar, or on the Briefcase Pane's "Close" button, to hide/show its pane.
-- Begin: Within _Benign Artichoke_...
-  - Add grinder.mov
-  - Add transcript.doc
-- Select: _Cuddly Antelope_
-  - Add file
-- Select: _Benign Artichoke_
-- Remove files
-  - Note: Briefcase incorrectly shows count of files at this point to be empty; functionally w/in this prototype, clicking on "Remove" just kicks you back to the first screen.
-- Repeat above steps within Benign Artichoke and Cuddly Antelope to re-populate Briefcase to contain 3 files
-- Click "Export Files"
-- Click pink-arrows to step-through stills that speak to anticipated activities via user feedback in UI
-- Concepts demonstrated in this Invision prototype:
-  - Toggling of _Briefcase_ pane with button in Top Bar
-  - The "Add" button is greyed-out as disabled, upon each file being added
-  - _Briefcase_ widget in the Top Bar reflecting the number of items queued for Export
-  - Option to remove files from _Briefcase_, contextually, in each Source's File panel
-  - Delete functionality implied (but not executable) from the _Briefcase_ pane
-  - What the _Briefcase_ pane looks like, when the authenticated user has... 
-    - ...not yet used Briefcase in the current session
-      - Dummy hyperlinks here assume there might be nifty documentation to link-out to
-    - ...already executed one Export in the current session
-    - ...populated the _Briefcase_, both before and after the first Export of the session
-    - ...hit the Export button, and Things Are Happening!
-      - How the widget's styling reflects the Active State, too.
-  - Not prototyped
-    - What error messaging might look like
-    - What exactly the opening of a new disposable-VM might look like
-      - Custom/discernible name option?
-      - Same VM for all exports, or would it need to be new ones for each export?
+### Replies
+section tbd, design completed
+
+### Network Failure
+section tbd, design completed
 ---
 
 ## Getting Started w/ Zeplin
