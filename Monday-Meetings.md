@@ -4,7 +4,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 
 ## 21 Jul 2019
 
-- Should we avoid adding another sd-dev VM for client development/testing in qubes? What do we gain form it? (See https://github.com/freedomofpress/securedrop-client/issues/483#issuecomment-513037893 )
+- Should we add another sd-dev VM for client development/testing in qubes? What do we gain form it? (See https://github.com/freedomofpress/securedrop-client/issues/483#issuecomment-513037893 )
 
 ## 8 Jul 2019
 
