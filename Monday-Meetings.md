@@ -2,6 +2,10 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 21 Jul 2019
+
+- Should we avoid adding another sd-dev VM for client development/testing in qubes? What do we gain form it? (See https://github.com/freedomofpress/securedrop-client/issues/483#issuecomment-513037893 )
+
 ## 8 Jul 2019
 
 - sqlite downgrades
