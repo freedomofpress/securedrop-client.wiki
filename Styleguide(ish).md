@@ -37,7 +37,7 @@ TL;DR: please carefully follow the click-through instructions listed with each p
 
 ### Export & Print Functionality
 Interaction model for all export/print functionality:
-![image](https://user-images.githubusercontent.com/8262612/62064571-fd7b8780-b1e1-11e9-8060-e381cbc33a60.png)
+![image](https://user-images.githubusercontent.com/8262612/62066477-433a4f00-b1e6-11e9-8678-15ba2bc480f2.png)
 
 Please see [**»» Invision Thingy ««**](https://invis.io/H2T7C3MSANJ) for further interactivity details, or ping Nina.
 - Overlay windows never re-position from opening placement, when sizing changes
