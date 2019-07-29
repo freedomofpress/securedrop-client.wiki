@@ -35,8 +35,15 @@ TL;DR: please carefully follow the click-through instructions listed with each p
 > Behavior is spec'd in two ways: through Gherkin blabs pasted into GH issues, and through interactive prototypes. Invision is what is used for most prototypes, but Studio is used for a few. Invision is a utility that enables designers to export our wireframes from Sketch, as clickable/navigable artifacts. Which is great! But, all "states" are fudged as static screens that need to be navigated to... and other limitations. Hence, they look shiney/pretty, but are very limited. 
 > </details>
 
-### Export Functionality
-— section tbd, design near completion —
+### Export & Print Functionality
+Interaction model for all export/print functionality:
+![image](https://user-images.githubusercontent.com/8262612/62064571-fd7b8780-b1e1-11e9-8060-e381cbc33a60.png)
+
+Please see [**Invision Thingy**](https://invis.io/H2T7C3MSANJ) for further interactivity details, or ping Nina.
+- Overlay windows never re-position from opening placement, when sizing changes
+  - Standard pattern = top edge will remain fixed, with bottom edge moving up or down to accommodate for more/less content w/ new window states
+  - When errors flash, the bottom edge will remain fixed with the window scaling UP (so the top-edge moves)
+  - When a user elects to show Help content, the top-edge of the window will remain fixed with the bottom edge moving to accommodate the new text.
 
 ### Replies
 — section tbd, design completed —
