@@ -39,7 +39,7 @@ TL;DR: please carefully follow the click-through instructions listed with each p
 Interaction model for all export/print functionality:
 ![image](https://user-images.githubusercontent.com/8262612/62064571-fd7b8780-b1e1-11e9-8060-e381cbc33a60.png)
 
-Please see [**Invision Thingy**](https://invis.io/H2T7C3MSANJ) for further interactivity details, or ping Nina.
+Please see [**»» Invision Thingy ««**](https://invis.io/H2T7C3MSANJ) for further interactivity details, or ping Nina.
 - Overlay windows never re-position from opening placement, when sizing changes
   - Standard pattern = top edge will remain fixed, with bottom edge moving up or down to accommodate for more/less content w/ new window states
   - When errors flash, the bottom edge will remain fixed with the window scaling UP (so the top-edge moves)
