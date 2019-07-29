@@ -2,6 +2,12 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 29 Jul 2019
+
+- Client gradient updates
+- Empty state in client
+- Print/export specs
+
 ## 21 Jul 2019
 
 - Should we add another sd-dev VM for client development/testing in qubes? What do we gain from it? (See https://github.com/freedomofpress/securedrop-client/issues/483#issuecomment-513037893 and https://github.com/freedomofpress/securedrop-workstation/issues/288 )
