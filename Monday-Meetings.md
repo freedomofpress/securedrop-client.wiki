@@ -2,6 +2,12 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 5 Aug 2019
+
+- how dates should be formatted in the source list
+- quick demo of recent UI changes
+- pause queue job and the follow-up tickets we need for restarting the client after closing it with jobs in the queue
+
 ## 29 Jul 2019
 
 - Client gradient updates
