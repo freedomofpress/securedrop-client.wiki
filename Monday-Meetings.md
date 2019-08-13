@@ -2,6 +2,15 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 19 Aug 2019
+
+- How to handle replies that cannot be sent because the queue is paused
+   - Option 1: Indicate that replies are pending
+   - Option 2: Disable reply controls (and other actions?) if queue is paused
+   - Option 3: Use existing failure indicators
+   - ...
+- Reference: Previous [reply/network error explorations](https://projects.invisionapp.com/share/KXS6I4C4QA2#/screens/365077768).
+
 ## 5 Aug 2019
 
 - how dates should be formatted in the source list
