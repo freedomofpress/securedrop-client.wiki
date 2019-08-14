@@ -2,7 +2,7 @@ Welcome to the securedrop-client wiki! This wiki is used for developer resources
 
 ### You will find here:
 * [[FAQ]] - helpful information for contributors 
-* [[Architecture]] - notes from architecture discussions
+* [[Architecture]] - SecureDrop Client architecture docs
 * [[Test Plan]] - test plans for pre-release QA
 * [[Styleguide(ish)]] - there's a font, a color, a placement spec, a behavior spec, and SO MUCH MORE, for that!
 * [[Glossary]] - a glossary of terms developed by the SecureDrop team
