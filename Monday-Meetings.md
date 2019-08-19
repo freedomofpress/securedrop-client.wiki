@@ -8,8 +8,11 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
    - Option 1: Indicate that replies are pending
    - Option 2: Disable reply controls (and other actions?) if queue is paused
    - Option 3: Use existing failure indicators
+   - Option 4: Indicate that replies are queued (not actively pending but waiting for network issues to resolve)
+   - Option 5: Show failed reply that ended up pausing the queue and all replies after that as red until network issue is resolved (trickier)
    - ...
 - Reference: Previous [reply/network error explorations](https://projects.invisionapp.com/share/KXS6I4C4QA2#/screens/365077768).
+- Quick checks: file sizes, text alignment in reply speech bubbles, rich text formatted text allowed in reply box even though we don't store it that way 
 
 ## 5 Aug 2019
 
