@@ -5,11 +5,12 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 ## 9 Sep 2019
 
 - Export challenges
-  - USB port numbers changing
+  - USB device identifier number gets reassigned
   - `x not in list` errors
-  - handling multiple usb devices (USB_CONNECTED status when usb is plugged in but not the right number after qubes reassignment of USB number, not the expected error status to indicate misconfiguration) 
+  - handling multiple usb devices
+  - export interface providing incorrect status outputs, e.g. USB_CONNECTED instead of ERROR_USB_CONFIGURATION
   - etc.
-- deleting archive after storing sensitive luks passphrase in metadata file that is included in the archive
+- sensitive luks passphrase in metadata file
 
 ## 19 Aug 2019
 
