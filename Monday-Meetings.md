@@ -10,6 +10,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
   - handling multiple usb devices
   - export interface providing incorrect status outputs, e.g. USB_CONNECTED instead of ERROR_USB_CONFIGURATION
   - etc.
+- polling for plugged in device vs a button
 - sensitive luks passphrase in metadata file
 
 ## 19 Aug 2019
