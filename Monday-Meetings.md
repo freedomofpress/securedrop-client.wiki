@@ -2,6 +2,14 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 9 Sep 2019
+
+- Export challenges
+  - USB port numbers changing
+  - `x not in list` errors
+  - handling multiple usb devices (USB_CONNECTED status when usb is plugged in but not the right number after qubes reassignment of USB number, not the expected error status to indicate misconfiguration) 
+  - etc.
+
 ## 19 Aug 2019
 
 - How to handle replies that cannot be sent because the queue is paused
