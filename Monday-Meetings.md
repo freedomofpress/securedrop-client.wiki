@@ -9,6 +9,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
   - `x not in list` errors
   - handling multiple usb devices (USB_CONNECTED status when usb is plugged in but not the right number after qubes reassignment of USB number, not the expected error status to indicate misconfiguration) 
   - etc.
+- deleting archive after storing sensitive luks passphrase in metadata file that is included in the archive
 
 ## 19 Aug 2019
 
