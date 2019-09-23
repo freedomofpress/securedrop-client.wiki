@@ -2,6 +2,10 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 23 Sep 2019
+- Export/print dialog UX
+- Export device numbering redux
+
 ## 9 Sep 2019
 
 - Export challenges
