@@ -2,6 +2,9 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 25 Oct 2019
+- Export strategies: https://github.com/freedomofpress/securedrop-export/issues/18#issuecomment-546541528
+
 ## 21 Oct 2019
 - Loading behavior
 - Goals for potential co-working day
