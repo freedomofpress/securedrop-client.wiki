@@ -2,7 +2,7 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
-## 25 Oct 2019
+## 11 Nov 2019
 - Pending replies, follow-up after https://github.com/freedomofpress/securedrop-client/pull/578: 
 
 Should replies sent while the queue is paused continue to show up as PENDING (in a translucent reply bubble) or show up as failed immediately, even though we store them as drafts, or show up as draft replies that can't be sent? Or should we stop disable the reply box after the queue is paused when a reply fails?
