@@ -37,7 +37,23 @@ sd-svs AppVM <- RPC (via qrexec) -> securedrop-proxy in sd-proxy AppVM
 
 # Queue Architecture
 
-Each `RunnableQueue` contains a `queue` object 
+A design goal of this application is for all API actions to occur via the queue (not true in the current codebase), of which we have two:
+
+* one for general network actions
+* one for downloading files
+
+Each queue processes one job at a time. They are implemented via the `RunnableQueue` class. Each `RunnableQueue` contains a `queue` attribute which is simply Python's priority queue implementation (`queue.PriorityQueue`). This is used to prioritize more important jobs over others. One of the quirks of Python's Priority queue is that it does not preserve FIFO ordering of objects with equal priorities. A counter was added to our job objects to ensure that the sort order of objects with equal priorities is stable. 
+
+We have several jobs, in order of priority highest to lowest:
+
+* `TokenInvalidationJob` - unimplemented, ensures that API tokens are marked as invalid on the server (highest priority job)
+* `PauseQueueJob` - implemented, pauses the queue when authentication errors (due to the token expiring) or network timeouts occur
+* `MetadataSyncJob` - unimplemented
+* `FileDownloadJob`, `MessageDownloadJob`, `ReplyDownloadJob` - downloads files, messages, or replies (equal priorities)
+* `DeletionJob` - unimplemented, deletes sources
+* `SendReplyJob` - sends a reply to a source
+* `UpdateStarJob` - updates a source star (to starred or unstarred), which is used to indicate interest in a source
+* `FlagJob` - unimplemented, flags a source for reply (this ensures that they have a key generated for them next time they log in)
 
 # Synchronizing state with the SecureDrop server
 
