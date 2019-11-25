@@ -2,6 +2,9 @@ Each Monday, the Client team meets for half an hour to discuss allthings to do w
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
+## 25 Nov 2019
+- Review latest export design
+
 ## 11 Nov 2019
 - Pending replies, follow-up issue: https://github.com/freedomofpress/securedrop-client/issues/604
 
