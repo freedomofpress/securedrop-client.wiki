@@ -2,6 +2,8 @@ Each Tuesday, the Client team meets for half an hour to discuss allthings to do 
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 ## 10 Dec 2019
+- Deletion progress indicator: https://github.com/freedomofpress/securedrop-client/issues/643
+- Sync API behavior: https://github.com/freedomofpress/securedrop-client/issues/462
 - Reply pending state redux
 
 ## 25 Nov 2019
