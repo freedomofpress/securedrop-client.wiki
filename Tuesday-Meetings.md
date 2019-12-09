@@ -4,7 +4,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 ## 10 Dec 2019
 - Deletion progress indicator: https://github.com/freedomofpress/securedrop-client/issues/643
 - Sync API behavior: https://github.com/freedomofpress/securedrop-client/issues/462
-- Reply pending state redux
+- (If we have time) Reply pending state redux
 
 ## 25 Nov 2019
 - Review latest export design
