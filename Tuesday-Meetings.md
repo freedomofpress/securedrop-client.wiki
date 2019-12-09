@@ -1,7 +1,7 @@
 Each Tuesday, the Client team meets for half an hour to discuss allthings to do with crafting this new application from scratch: Queue design, UX design, resourcing needs—anything! 
 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
-## 9 Dec 2019
+## 10 Dec 2019
 - Reply pending state redux
 
 ## 25 Nov 2019
