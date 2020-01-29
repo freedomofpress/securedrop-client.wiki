@@ -49,12 +49,12 @@ Here is a list of client behavior that requires testing before merging a PR.
 **When** I add a reply<br>
 **Then** the reply should be displayed in "sending" state
 
-**Given** that the client is in the error state specified here<br>
+**Given** that the client is in the network error state<br>
 **When** I star a source<br>
 **Then** the source should be displayed in "starred" state
 
 TBD, pending https://github.com/freedomofpress/securedrop-client/issues/534:
 
-**Given** that the client is in the error state specified here<br>
+**Given** that the client is in the network error state<br>
 **When** I delete a source<br>
 **Then** the source should be displayed in "deletion pending" state
