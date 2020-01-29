@@ -15,45 +15,45 @@ Here is a list of client behavior that requires testing before merging a PR.
 
 ### Network Testing
 
-**Given** that I have performed some operations on the client
-**And** I have temporarily lost (Tor) network connectivity
-**When** the client has performed a set number of automatic retries that have failed
-**Then** it should alert me to the error ("The server cannot be reached" or similar)
+**Given** that I have performed some operations on the client<br>
+**And** I have temporarily lost (Tor) network connectivity<br>
+**When** the client has performed a set number of automatic retries that have failed<br>
+**Then** it should alert me to the error ("The server cannot be reached" or similar)<br>
 
-**Given** that I have performed some operations on the client
-**And** some of those operations fail for reasons unrelated to Tor network connectivity (e.g., attempting to star a source that has since been deleted)
-**When** the client recognizes the failure
+**Given** that I have performed some operations on the client<br>
+**And** some of those operations fail for reasons unrelated to Tor network connectivity (e.g., attempting to star a source that has since been deleted)<br>
+**When** the client recognizes the failure<br>
 **Then** it should **not** report this as a network error
 
-**Given** that some operations have repeatedly failed due to network issues
-**When** I click "Retry"
+**Given** that some operations have repeatedly failed due to network issues<br>
+**When** I click "Retry"<br>
 **Then** the error message should disappear, and the client should attempt to resume processing the queue
 
-**Given** that some operations have repeatedly failed due to network issues
-**When** I do nothing
-**Then** the client should periodically test connectivity
-**And** the error message should disappear when connectivity is restored
+**Given** that some operations have repeatedly failed due to network issues<br>
+**When** I do nothing<br>
+**Then** the client should periodically test connectivity<br>
+**And** the error message should disappear when connectivity is restored<br>
 **And** the queue should be resumed when connectivity is restored
 
-**Given** that I have retried an operation that has previously failed
-**And** the network is still down
-**When** the operation fails again after a limited number of retries
+**Given** that I have retried an operation that has previously failed<br>
+**And** the network is still down<br>
+**When** the operation fails again after a limited number of retries<br>
 **Then** it the client should again alert me to the network error
 
-**Given** that the client is in the network error state
-**When** I perform an operation that requires connectivity (e.g., reply)
-**Then** that operation should be processed normally (e.g., added to queue)
+**Given** that the client is in the network error state<br>
+**When** I perform an operation that requires connectivity (e.g., reply)<br>
+**Then** that operation should be processed normally (added to queue)<br>
 **And** the queue should continue to be paused until network connectivity is restored
 
-**Given** that the client is in the network error state
-**When** I add a reply
+**Given** that the client is in the network error state<br>
+**When** I add a reply<br>
 **Then** the reply should be displayed in "sending" state
 
-**Given** that the client is in the error state specified here
-**When** I star a source
+**Given** that the client is in the error state specified here<br>
+**When** I star a source<br>
 **Then** the source should be displayed in "starred" state
 
 TBD, pending https://github.com/freedomofpress/securedrop-client/issues/534 :
-**Given** that the client is in the error state specified here
-**When** I delete a source
-**Then** the source should be displayed in "deletion pending" state 
+**Given** that the client is in the error state specified here<br>
+**When** I delete a source<br>
+**Then** the source should be displayed in "deletion pending" state
