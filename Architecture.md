@@ -8,7 +8,7 @@ The SecureDrop Client is a Qubes-based desktop application for journalists to in
 It uses the securedrop-sdk, which is an API client for the SecureDrop journalist API. When used in Qubes, the SDK uses the securedrop-proxy, which runs in a VM with network access.
  
 ```
-sd-svs AppVM <- RPC (via qrexec) -> securedrop-proxy in sd-proxy AppVM
+sd-app AppVM <- RPC (via qrexec) -> securedrop-proxy in sd-proxy AppVM
 ```
 
 # Code Structure
