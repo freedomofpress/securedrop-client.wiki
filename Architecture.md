@@ -52,6 +52,8 @@ The `ApiSyncBackgroundTask` class only contains a `MetadataSyncJob` and a method
 
 The `ApiJobQueue` class manages two threads running separate queues: one that enqueues `FileDownloadJob`s and one that enqueues other user-initiated jobs (`SendReplyJob`, `DeleteSourceJob`, and `UpdateStarJob`) as well as sync-initiated jobs (`MessageDownloadJob` and `ReplyDownloadJob`).
 
+`ApiJobQueue` starts the queues when its `start` method is called with an auth token to ensure jobs are able to make their requests. It stops the queues when the `stop` method is called. If the queues had to pause, that is if they returned from their processing loop because of too many `RequestTimeoutError`s, then processing is restarted when its `resume_queues` method is called.
+
 Each queue processes one job at a time. They are implemented via the `RunnableQueue` class. Each `RunnableQueue` contains a `queue` attribute which is simply Python's priority queue implementation (`queue.PriorityQueue`). This is used to prioritize more important jobs over others. One of the quirks of Python's Priority queue is that it does not preserve FIFO ordering of objects with equal priorities. A counter was added to our job objects to ensure that the sort order of objects with equal priorities is stable. 
 
 We have several jobs, in order of priority highest to lowest:
@@ -65,6 +67,13 @@ We have several jobs, in order of priority highest to lowest:
 
 ## How Queue processing works
 
+`RunnableQueue` maintains a priority queue and processes jobs in that queue. It continuously processes the next job in the queue, which is ordered by highest priority. Priority is based on job type. If multiple jobs of the same type are added to the queue then they are retrieved in FIFO order.
+
+If a `RequestTimeoutError` is encountered while processing a job, the job will be added back to the queue, the processing loop will stop, and the paused signal will be emitted. New jobs can still be added, but the processing function will need to be called again in order to resume. The processing loop is resumed when the resume signal is emitted.
+
+If an `ApiInaccessibleError` is encountered while processing a job, the auth token will be set to `None` and the processing loop will stop. If the queue is resumed before the queue manager stops the queue thread, the auth token will still be `None` and the next job will raise an `ApiInaccessibleError` before it makes an API call, which will repeat this process.
+
+Any other exception encountered while processing a job is unexpected, so the queue will drop the job and continue on to processing the next job. The job itself is responsible for emiting the success and failure signals, so when an unexpected error occurs, it should emit the failure signal so that the Controller can respond accordingly.
 
 # Synchronizing state with the SecureDrop server
 
