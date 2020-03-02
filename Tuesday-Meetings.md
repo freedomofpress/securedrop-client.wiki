@@ -4,6 +4,7 @@ _Nominations_ for what to discuss in the next such meeting, may be listed below.
 
 ## 3 Mar 2020
 - How draft replies are managed (when they are deleted, updated to failed)
+- Which race conditions we handle in the client, and which race conditions we don't
 - How ordering of replies work
 - #825 (packaged client bug) if there are updates
 
