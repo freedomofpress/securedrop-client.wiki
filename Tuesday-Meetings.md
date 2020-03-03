@@ -3,10 +3,13 @@ Each Tuesday, the Client team meets for half an hour to discuss allthings to do 
 _Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
 
 ## 3 Mar 2020
+
 - How draft replies are managed (when they are deleted, updated to failed)
 - Which race conditions we handle in the client, and which race conditions we don't
 - How ordering of replies work
 - #825 (packaged client bug) if there are updates
+- Truncation issue
+- Login error message
 
 ## 10 Dec 2019
 - Deletion progress indicator: https://github.com/freedomofpress/securedrop-client/issues/643
