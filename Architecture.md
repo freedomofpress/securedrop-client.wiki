@@ -69,7 +69,7 @@ We have several jobs, in order of priority highest to lowest:
 
 `RunnableQueue` maintains a priority queue and processes jobs in that queue. It continuously processes the next job in the queue, which is ordered by highest priority. Priority is based on job type. If multiple jobs of the same type are added to the queue then they are retrieved in FIFO order.
 
-If a `RequestTimeoutError` is encountered while processing a job, the job will be added back to the queue, the processing loop will stop, and the paused signal will be emitted. New jobs can still be added, but the processing function will need to be called again in order to resume. The processing loop is resumed when the resume signal is emitted.
+If a `RequestTimeoutError` or `ServerConnectionError` is encountered while processing a job, the job will be added back to the queue, the processing loop will stop, and the paused signal will be emitted. New jobs can still be added, but the processing function will need to be called again in order to resume. The processing loop is resumed when the resume signal is emitted.
 
 If an `ApiInaccessibleError` is encountered while processing a job, the auth token will be set to `None` and the processing loop will stop. If the queue is resumed before the queue manager stops the queue thread, the auth token will still be `None` and the next job will raise an `ApiInaccessibleError` before it makes an API call, which will repeat this process.
 
@@ -85,6 +85,14 @@ For pending or failed replies, they are stored persistently in the client databa
 * a `timestamp` which contains the `timestamp` the draft reply was saved locally: this is used to order drafts in the case where there are multiple drafts sent after a given reply (i.e. when `file_counter` is the same for multiple drafts).
 
 On the client side, the order of a conversation item within the conversation view (i.e. the widget index) reflects the order of the item within the source's conversation collection, which is ordered first by `file_counter` (for draft replies, messages, files, and replies), and then by `timestamp` (used for draft replies only). 
+
+Recapping, the relevant attribute for ordering are:
+* for `Reply` objects (successful replies): `file_counter`
+* for `File` objects: `file_counter`
+* for `Message` objects: `file_counter`
+* for `DraftReply` objects (pending or failed replies): `file_counter`, and then `timestamp`. For a draft, it's initial `file_counter` is set to the current value of `source.interaction_count`.
+
+The maximum `file_counter` for all items associated with a given source is equal to the `Source.interaction_count` for the source.
 
 ## Sending replies
 
