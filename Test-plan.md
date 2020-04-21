@@ -13,6 +13,10 @@ Here is a list of client behavior that requires testing before merging a PR.
 - [ ] I can see an error message when I try to delete or star sources in the client when in offline mode
 - [ ] I can read conversations when in offline mode
 
+### Input Testing
+
+* [Message Test Data](https://github.com/freedomofpress/securedrop-client/wiki/Message-Test-Data)
+
 ### Network Testing
 
 **Given** that I have performed some operations on the client<br>
