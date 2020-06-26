@@ -17,6 +17,7 @@ Here is a list of client behavior that requires testing before merging a PR.
 
 * [Message Test Data](https://github.com/freedomofpress/securedrop-client/wiki/Message-Test-Data)
 * https://github.com/minimaxir/big-list-of-naughty-strings/blob/master/blns.txt
+* For reference, we also have a collection of UX prototyping data here: https://github.com/freedomofpress/securedrop-ux/blob/master/dummydata.txt
 
 ### Network Testing
 
