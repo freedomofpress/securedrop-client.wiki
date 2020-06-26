@@ -14,6 +14,7 @@ https://github.com/freedomofpress/securedrop-client/pull/1050
 ```
 ~!@#$%^&*()_+{}|:"<>?~!@#$%^&*()_+{}|:"<>?~!@#$%^&*()_+{}|:"<>?~!@#$%
 ```
+
 ```
 Ω≈ç√∫˜µ≤≥÷åß∂ƒ©˙∆˚¬…æœ∑´®†¥¨ˆøπ“‘
 ```
@@ -84,6 +85,7 @@ thisisalongwordwithoutspacesordashesthisisalongwordwithoutspacesordashesthisisal
 ## Tabs
 ```
 ............................................................................................................................		.
+```
 ```
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In a neque vitae diam blandit porttitor id in leo. Fusce varius urna a suscipit euismod. Praesent dapibus, dui vehicula accumsan ornare, augue felis maximus metus, quis faucibus magna libero id lectus. Sed lobortis vestibulum finibus. Integer dui lorem, porttitor dapibus malesuada in, vestibulum id tellus. Phasellus sollicitudin orci nunc, sed fringilla odio lobortis commodo. Duis rutrum nunc justo, sit amet dictum nulla aliquam at. Fusce non nisi mauris. Maecenas et auctor purus, lacinia elementum velit. Mauris congue est ac tortor auctor hendrerit. Fusce ac sollicitudin augue. Etiam imperdiet purus quis risus ultrices, ut iaculis ante convallis.
 
