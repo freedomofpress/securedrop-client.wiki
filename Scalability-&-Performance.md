@@ -1,4 +1,4 @@
-## Scalability requirements
+## Scalability and Performance requirements
 * The client needs to be responsive with up to **300** sources.
 * The client needs to be responsive with up to **100** submissions and replies per source.
 
