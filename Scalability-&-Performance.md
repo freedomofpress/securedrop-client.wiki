@@ -25,4 +25,4 @@ To create one source with many messages and replies:
 3. `./qa_loader.py --journalist-count 1 --source-count 1 --submissions-per-source 500 --replies-per-source 500 --source-reply-fraction 1`
 
 ## Tips for improving performance
-* In Qt you can use QTimer to schedule slices of work 
+* In Qt you can use QTimer to schedule slices of work so that a long-running operation doesn't obstruct event processing in the GUI for a long time. See example here: https://github.com/freedomofpress/securedrop-client/blob/6f70b18f308a11b63735d5d8b6ee72cb8ceb5239/securedrop_client/gui/widgets.py#L883. This can also make an application _less_ responsive if you don't choose the right slice size.
