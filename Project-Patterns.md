@@ -22,7 +22,7 @@
 | │   ├── db.py                      | sqlalchemy models                    |
 | │   ├── export.py                  | exports files to qubes sd-devices vm |
 | │   ├── **gui**                    | gui for the application              |
-| │   ├── __init__.py                | TK                                   |
+| │   ├── \_\_init\_\_.py            | contains the application version     |
 | │   ├── logic.py                   | TK                                   |
 | │   ├── __main__.py                | TK                                   |
 | │   ├── queue.py                   | TK                                   |
