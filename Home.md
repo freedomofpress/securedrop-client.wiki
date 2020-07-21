@@ -3,8 +3,8 @@ Welcome to the securedrop-client wiki! This wiki is used for developer resources
 ### You will find here:
 * [[FAQ]] - helpful information for contributors 
 * [[Architecture]] - SecureDrop Client architecture docs
-* [[Project patterns]] - How the SecureDrop Client project is organized
-* [[Scalability & Performance]] - a place to keep track of what kind of scale we support and performance metrics
+* [[Project Patterns]] - how the project is organized
+* [Scalability & Performance](https://github.com/freedomofpress/securedrop-client/wiki/Scalability-&-Performance) - a place to keep track of what kind of scale we support and performance metrics
 * [[Test Plan]] - test plans for pre-release QA
 * [[Glossary]] - a glossary of terms developed by the SecureDrop team
 * [[Tuesday Meetings]] - nominated agenda items for our next Client Team meeting, and notes from past meetings
