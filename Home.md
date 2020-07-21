@@ -3,13 +3,14 @@ Welcome to the securedrop-client wiki! This wiki is used for developer resources
 ### You will find here:
 * [[FAQ]] - helpful information for contributors 
 * [[Architecture]] - SecureDrop Client architecture docs
+* [[Project patterns]] - How the SecureDrop Client project is organized
 * [[Scalability & Performance]] - a place to keep track of what kind of scale we support and performance metrics
 * [[Test Plan]] - test plans for pre-release QA
-* [[Styleguide(ish)]] - there's a font, a color, a placement spec, a behavior spec, and SO MUCH MORE, for that!
 * [[Glossary]] - a glossary of terms developed by the SecureDrop team
 * [[Tuesday Meetings]] - nominated agenda items for our next Client Team meeting, and notes from past meetings
 
 ### Please visit the [UX wiki](https://github.com/freedomofpress/securedrop-ux/wiki) for:
+* [[Styleguide(ish)]] - there's a font, a color, a placement spec, a behavior spec, and SO MUCH MORE, for that!
 * [UX Project Board](https://github.com/freedomofpress/securedrop-ux/projects/3) with Issues that reflect ongoing design and user research tasks.
 * [Meetings Archive](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings) to see artifacts shared and notes from ux design reviews (many of which are focused on Client things).
 * [User Research](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018)) that's informed the Client's design decisions to date.
