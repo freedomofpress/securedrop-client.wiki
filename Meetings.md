@@ -1,6 +1,4 @@
-Each Tuesday, the Client team meets for half an hour to discuss allthings to do with crafting this new application from scratch: Queue design, UX design, resourcing needs—anything! 
-
-_Nominations_ for what to discuss in the next such meeting, may be listed below... however priority will always be given to what needs resolution the soonest, to unblock contributors.
+This page holds notes and agendas for regular or irregular conversations pertaining to the development of the SecureDrop Client.
 
 ## 3 Mar 2020
 
