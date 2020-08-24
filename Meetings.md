@@ -1,5 +1,9 @@
 This page holds notes and agendas for regular or irregular conversations pertaining to the development of the SecureDrop Client.
 
+## 24 August 2020
+
+Read/Unread User Research & MVP discussion: see https://github.com/freedomofpress/securedrop-ux/wiki/Meetings-2020-08-24-(Read-Unread)
+
 ## 3 Mar 2020
 
 - How draft replies are managed (when they are deleted, updated to failed)
