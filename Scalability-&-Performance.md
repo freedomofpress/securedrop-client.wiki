@@ -1,6 +1,8 @@
 ## Scalability and Performance requirements
-* The client needs to be responsive with up to **300** sources.
+* The client needs to be responsive with up to **600** sources.
 * The client needs to be responsive with up to **100** submissions and replies per source.
+* See benchmarking results to get an idea of performance:
+
 
 ## Benchmarking
 * Loading the source list (breakdown): https://github.com/freedomofpress/securedrop-client/issues/1009#issuecomment-606167102
