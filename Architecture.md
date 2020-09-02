@@ -2,6 +2,10 @@
 
 The SecureDrop Client is a Qubes-based desktop application for journalists to interact with sources and their SecureDrop submissions. It runs in a non-networked AppVM and launches other AppVMs as needed in order to view, process, manipulate, and export files from sources. 
 
+# Specs
+
+* [API Queue (DRAFT)](https://docs.google.com/document/d/1oiJdP5uvDEBrR6KyxTfR04NG0M0gW-GPoeKF9hJD4nA/edit)
+* [Seen/ Unseen](https://docs.google.com/document/d/1szPEKI1gTpRiM_YI87plKgiW39T7zT4Y4HG0uFnsJD4/edit#heading=h.5llqq3xyh04w)
 
 # Inter-VM communication
 
@@ -102,8 +106,3 @@ Example of reply sending:
 3. User adds `DraftReply` S, it has `file_counter=2` and `timestamp(S) > timestamp(R)`.
 4. `DraftReply` R is saved on the server with `file_counter=4` (this can happen as other journalists can be sending replies), it is converted to `Reply` R locally.
 5. We now update `file_counter` on `DraftReply` S such that it appears _after_ `Reply` R in the conversation view.
-
-## Specs
-
-* [API Queue (DRAFT)](https://docs.google.com/document/d/1oiJdP5uvDEBrR6KyxTfR04NG0M0gW-GPoeKF9hJD4nA/edit)
-* [Seen/ Unseen](https://docs.google.com/document/d/1szPEKI1gTpRiM_YI87plKgiW39T7zT4Y4HG0uFnsJD4/edit#heading=h.5llqq3xyh04w)
