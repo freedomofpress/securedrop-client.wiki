@@ -1,8 +1,7 @@
 ## Scalability and Performance requirements
 * The client needs to be responsive with up to **600** sources.
-* The client needs to be responsive with up to **100** submissions and replies per source.
-* See benchmarking results to get an idea of performance:
-
+* The client needs to be responsive with up to **100** messages and **100** replies per source.
+* A sync (`get_sources` + `get_all_submissions` + `get_all_replies`  + `update_local_storage`) should not take longer than 60 seconds over Tor.
 
 ## Benchmarking
 * Loading the source list (breakdown): https://github.com/freedomofpress/securedrop-client/issues/1009#issuecomment-606167102
