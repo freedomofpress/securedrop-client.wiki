@@ -3,7 +3,7 @@ Welcome to the securedrop-client wiki! This wiki is used for developer resources
 ### You will find here:
 * [[FAQ]] - helpful information for contributors 
 * [Packaging FAQ](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/FAQ) - frequently asked questions about reproducible wheels, debs, and diff reviews
-* [Dependency Management](https://github.com/freedomofpress/securedrop/wiki/Dependency-Update-Policies) - How we specify and update dependencies
+* [Dependency Management](https://github.com/freedomofpress/securedrop/wiki/Dependency-specification-and-update-policiess) - How we specify and update dependencies
 * [[Architecture]] - SecureDrop Client architecture docs
 * [[Project Patterns]] - how the project is organized
 * [[Styleguide(ish)]] - there's a font, a color, a placement spec, a behavior spec, and SO MUCH MORE, for that!
