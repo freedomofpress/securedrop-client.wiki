@@ -1,10 +1,11 @@
 ### Welcome!
-We have split communicating about UX for the Qubes Workstation Client into two segments: _Styling_ and _Behavior_. 
+Communication about the UX for the SDW Client has been split into two segments: _Styling_ and _Behavior_. 
 _Styling_ references visual design things, whereas _behavior_ references interactivity. Between the two, are _states_. 
 
-We have also split the UI into [various named components and sections](https://scene.zeplin.io/project/5c807ea562f734bd2756b243/screen/5c80949bb8521c624af1ad6c). 
+We have also split the UI into [various named components and sections](https://www.figma.com/file/vs52zFnp5zpEHfCnTI0R3U/SDW-Design-System?node-id=65%3A2291). 
 
-New to working on the Client? Hooray! Read a bit about [how we're working with Zeplin](https://github.com/freedomofpress/securedrop-client/wiki/Styleguide%28ish%29#getting-started-w-zeplin), a collaboration utility for Sketch. CSS specs and mockups can be found, there. I know, they spell it wrong.
+New to working on the Client? Welcome! We are in the process of migrating all design specs into Figma, from Zeplin. The below sentence has been depreciated, but will remain visible until the migration is complete. See guide written for the SD team, about [how we are using Figma](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma).
+> Read a bit about [how we're working with Zeplin](https://github.com/freedomofpress/securedrop-client/wiki/Styleguide%28ish%29#getting-started-w-zeplin), a collaboration utility for Sketch. CSS specs and mockups can be found, there. I know, they spell it wrong.
 
 ---
 
@@ -15,8 +16,15 @@ New to working on the Client? Hooray! Read a bit about [how we're working with Z
 Also: Peter Collingridge's [SVG Optimiser](https://petercollingridge.appspot.com/svg-optimiser) (nina's fav!)
 
 ### Color
-A broad spectrum of hex values are used to bring color into the Client. Below is the palette of targeted colors. What's up with the tertiary hues? See [Joseph Albers' observed behavior of color in context](https://albersfoundation.org/teaching/josef-albers/interaction-of-color/publications/#slide6). TL;DR, please follow the CSS values shown in Zeplin—and when in doubt, ask. :)
-![Client Palette](https://github.com/freedomofpress/securedrop-ux/blob/master/Workstation%20Production%20Assets/CoreColours.png)
+A broad spectrum of hex values are used to bring color into the Client. Below is the palette of targeted colors. What's up with abundance of hues? See [Joseph Albers' observed behavior of color in context](https://albersfoundation.org/teaching/josef-albers/interaction-of-color/publications/#slide6). TL;DR, please follow the values shown in linked-to specs (Figma or Zeplin)—and when in doubt, ask. :)
+![Client Palette](https://www.figma.com/file/gMltGAq8YhrjhpLHyr7PpyqR/SD-Colors?node-id=0%3A1)
+
+## Design System
+**Components, buttons, and states for allthethings are being formalized in [a design system in Figma](https://www.figma.com/file/vs52zFnp5zpEHfCnTI0R3U/SDW-Design-System?node-id=0%3A1). **
+
+At the time of this writing the Design System is in progress and this page will be updated when it is complete. Most components will have both a static design spec (as a group in the above Figma design file), and will also be included in an interactive thingy that is viewable as a "Prototype," for viewing hover/active/press states. Look for the interactive previews in the "Flows" section of the "Interactive" panel/tab on the far-Right pane, just below the big blue "Share" button. Do note, that the "Press" state is intended to only show to users in a fraction of a second—but because of limitations with Figma, show until your mouse leaves the component. 
+
+Look for comments throughout the Figma file, both using its "Comments" feature and Pink or Orange or Green annotations throughout (most will just be pink. See guide for author color coding of Annotations in the Client Colors page above).
 
 ### Typography
 The two fonts used in the client are [**Montserrat**](https://fonts.google.com/specimen/Montserrat) and [**Source Sans Pro**](https://fonts.google.com/specimen/Source+Sans+Pro)
@@ -32,7 +40,8 @@ The two fonts used in the client are [**Montserrat**](https://fonts.google.com/s
 ## Behavior 
 TL;DR: please carefully follow the click-through instructions listed with each prototype!
 > <details><summary>About <em>Behavior</em> section</summary>
-> Behavior is spec'd in two ways: through Gherkin blabs pasted into GH issues, and through interactive prototypes. Invision is what is used for most prototypes, but Studio is used for a few. Invision is a utility that enables designers to export our wireframes from Sketch, as clickable/navigable artifacts. Which is great! But, all "states" are fudged as static screens that need to be navigated to... and other limitations. Hence, they look shiney/pretty, but are very limited. 
+> Behavior is spec'd in two ways: through Gherkin bits pasted into GH issues, and through interactive prototypes. We are working towards migrating all prototypes into Figma, but some may remain in prior media. Below sentence depreciated, but will remain until migration complete.
+Invision is what is used for most prototypes, but Studio and UXPin have used for a few. Invision is a utility that enables designers to export our wireframes from Sketch, as clickable/navigable artifacts. Which is great! But, all "states" are fudged as static screens that need to be navigated to... and other limitations. Hence, they look shiney/pretty, but are very limited. 
 > </details>
 
 ### Export & Print Functionality
