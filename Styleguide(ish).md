@@ -14,13 +14,14 @@ New to working on the Client? Welcome! We are in the process of migrating all de
 [**»» Content Inventory ««**](https://github.com/freedomofpress/securedrop-ux/issues/17) 
 
 Also: Peter Collingridge's [SVG Optimiser](https://petercollingridge.appspot.com/svg-optimiser) (nina's fav!)
+NOTE: With Figma, high quality SVGs may be directly generated from "final" mockups; but those mockups need to be linked-to in an issue, and noted as containing production ready art. 
 
 ### Color
 A broad spectrum of hex values are used to bring color into the Client. Below is the palette of targeted colors. What's up with abundance of hues? See [Joseph Albers' observed behavior of color in context](https://albersfoundation.org/teaching/josef-albers/interaction-of-color/publications/#slide6). TL;DR, please follow the values shown in linked-to specs (Figma or Zeplin)—and when in doubt, ask. :)
 ![Client Palette](https://www.figma.com/file/gMltGAq8YhrjhpLHyr7PpyqR/SD-Colors?node-id=0%3A1)
 
 ## Design System
-**Components, buttons, and states for allthethings are being formalized in [a design system in Figma](https://www.figma.com/file/vs52zFnp5zpEHfCnTI0R3U/SDW-Design-System?node-id=0%3A1). **
+:mega: **Components, buttons, and states for allthethings are being formalized in [a design system in Figma](https://www.figma.com/file/vs52zFnp5zpEHfCnTI0R3U/SDW-Design-System?node-id=0%3A1).** :tada:
 
 At the time of this writing the Design System is in progress and this page will be updated when it is complete. Most components will have both a static design spec (as a group in the above Figma design file), and will also be included in an interactive thingy that is viewable as a "Prototype," for viewing hover/active/press states. Look for the interactive previews in the "Flows" section of the "Interactive" panel/tab on the far-Right pane, just below the big blue "Share" button. Do note, that the "Press" state is intended to only show to users in a fraction of a second—but because of limitations with Figma, show until your mouse leaves the component. 
 
