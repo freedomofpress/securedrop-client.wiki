@@ -4,7 +4,7 @@
 
 # Data-flow diagram
 
-https://github.com/freedomofpress/securedrop-workstation/blob/main/docs/images/data-flow-diagram.png
+![](https://github.com/freedomofpress/securedrop-workstation/blob/main/docs/images/data-flow-diagram.png)
 
 # Specs
 
