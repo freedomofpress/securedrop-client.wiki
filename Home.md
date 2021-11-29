@@ -4,7 +4,7 @@ Welcome to the securedrop-client wiki! This wiki is used for developer resources
 * [[Architecture]] - Architecture docs
 * [[Development]] - Useful docs for contributors
 * [[Styleguide(ish)]] - Design System now in development (Nov 2021), being documented here!
-* [[Test Plan]] - test plans for pre-release QA
+* [[QA]] - test plans for pre-release QA
 * [[Glossary]] - a glossary of terms developed by the SecureDrop team
 
 ### Please visit the [UX wiki](https://github.com/freedomofpress/securedrop-ux/wiki) for:
