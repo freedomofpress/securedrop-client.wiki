@@ -1,23 +1,8 @@
 Welcome to the securedrop-client wiki! This wiki is used for developer resources. For proper documentation, see: [README.md](https://github.com/freedomofpress/securedrop-client/blob/master/README.md)
 
 ### You will find here:
+* [[Roadmap]] - Project plans
 * [[Architecture]] - Architecture docs
 * [[Development]] - Useful docs for contributors
-* [[Styleguide(ish)]] - Design System now in development (Nov 2021), being documented here!
 * [[QA]] - test plans for pre-release QA
 * [[Glossary]] - a glossary of terms developed by the SecureDrop team
-
-### Please visit the [UX wiki](https://github.com/freedomofpress/securedrop-ux/wiki) for:
-* [UX Project Board](https://github.com/freedomofpress/securedrop-ux/projects/3) with Issues that reflect ongoing design and user research tasks.
-* [Meetings Archive](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings) to see artifacts shared and notes from ux design reviews (many of which are focused on Client things).
-* [User Research](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018)) that's informed the Client's design decisions to date.
-* [UX Project Page](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation) A bit out of date, but a nice archive of the project's early UX work.
-
-### Please visit [SecureDrop wiki](https://github.com/freedomofpress/securedrop/wiki) for:
-* [Development Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap) - for concise information about coming releases and prototyping work
-* [Standup Notes](https://github.com/freedomofpress/securedrop/wiki/Standup-Notes) - for notes from our daily standup Monday, Tuesday, Wednesday, Thursday, Friday. (Thursdays are extended to 30 minutes to allow for small updates and issue/PR triage.)
-* [Sprint Planning Notes](https://github.com/freedomofpress/securedrop/wiki/Sprint-Planning-Notes) - capturing agendas/outputs of sprint planing meetings every two weeks
-* [Code Reviews](https://github.com/freedomofpress/securedrop/wiki/Code-Reviews) - capturing suggested topics for our code review sessions (jointly learning a section of the codebase/dev environment), every two weeks
-* [Architecture Meetings](https://github.com/freedomofpress/securedrop/wiki/Architecture-Meetings) - notes from intermittent discussions about major architectural questions
-* [Retrospectives](https://github.com/freedomofpress/securedrop/wiki/Retrospectives) - learning from history :)
-* [Dependency Update Policies](https://github.com/freedomofpress/securedrop/wiki/Dependency-Update-Policies) - policies for updating dependencies
