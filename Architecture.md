@@ -1,10 +1,14 @@
 # Overview
 
-The SecureDrop Client is a Qubes-based desktop application for journalists to interact with sources and their SecureDrop submissions. It runs in a non-networked AppVM and launches other AppVMs as needed in order to view, process, manipulate, and export files from sources. 
+`securedrop-client` is a Qubes-based desktop application for journalists using SecureDrop. It runs on [SecureDrop Worksation](https://github.com/freedomofpress/securedrop-workstation) in a non-networked VM and launches other VMs as needed in order to securely communicate with sources and handle submissions.
+
+# Data-flow diagram
+
+https://github.com/freedomofpress/securedrop-workstation/blob/main/docs/images/data-flow-diagram.png
 
 # Specs
 
-* [API Queue (DRAFT)](https://docs.google.com/document/d/1oiJdP5uvDEBrR6KyxTfR04NG0M0gW-GPoeKF9hJD4nA/edit)
+* [API Queue)](https://docs.google.com/document/d/1oiJdP5uvDEBrR6KyxTfR04NG0M0gW-GPoeKF9hJD4nA/edit)
 * [Seen/ Unseen](https://docs.google.com/document/d/1szPEKI1gTpRiM_YI87plKgiW39T7zT4Y4HG0uFnsJD4/edit#heading=h.5llqq3xyh04w)
 
 # Inter-VM communication
