@@ -1,8 +1,87 @@
-## Internationalization (i18n)
-
 *This page is a work in progress.*  For more information, see
 <https://github.com/freedomofpress/securedrop-client/issues/1304>
 and <https://docs.securedrop.org/en/stable/development/i18n.html>.
+
+## Tutorial
+
+Let's say you've made the following string change in the Client's
+Python source code:
+
+```sh-session
+$ git diff
+diff --git a/securedrop_client/app.py b/securedrop_client/app.py
+index 6b95eda..13ee15d 100644
+--- a/securedrop_client/app.py
++++ b/securedrop_client/app.py
+@@ -175,7 +175,7 @@ def prevent_second_instance(app: QApplication, unique_name: str) -> None:
+         if e.errno == ALREADY_BOUND_ERRNO:
+             err_dialog = QMessageBox()
+             err_dialog.setText(
+-                _("{application_name} is already running").format(
++                _("{application_name} is already running!").format(
+                     application_name=app.applicationName()
+                 )
+             )
+```
+
+When you go to commit, you'll receive the following error:
+
+```sh-session
+$ git commit --all --message "changes a string"
+[...]
+writing PO template file to securedrop_client/locale/messages.pot
+Translation catalog is out of date. Please run "make extract-strings" and commit the changes.
+make: *** [check-strings] Error 1
+```
+
+**NB.**  If you *don't* receive this error above locally, run `make
+hooks`.  (Otherwise, you *will* receive this error when your branch
+fails linting in CI.)
+
+As prompted, run `make extract-strings` and try again:
+
+```sh-session
+$ make extract-strings
+[...]
+writing PO template file to securedrop_client/locale/messages.pot
+$ git diff
+diff --git a/securedrop_client/app.py b/securedrop_client/app.py
+index 6b95eda..13ee15d 100644
+--- a/securedrop_client/app.py
++++ b/securedrop_client/app.py
+@@ -175,7 +175,7 @@ def prevent_second_instance(app: QApplication, unique_name: str) -> None:
+         if e.errno == ALREADY_BOUND_ERRNO:
+             err_dialog = QMessageBox()
+             err_dialog.setText(
+-                _("{application_name} is already running").format(
++                _("{application_name} is already running!").format(
+                     application_name=app.applicationName()
+                 )
+             )
+diff --git a/securedrop_client/locale/messages.pot b/securedrop_client/locale/messages.pot
+index 51c95cc..524cdde 100644
+--- a/securedrop_client/locale/messages.pot
++++ b/securedrop_client/locale/messages.pot
+@@ -16,7 +16,7 @@ msgstr ""
+ "Content-Transfer-Encoding: 8bit\n"
+ "Generated-By: Babel 2.9.1\n"
+ 
+-msgid "{application_name} is already running"
++msgid "{application_name} is already running!"
+ msgstr ""
+ 
+ msgid "The SecureDrop server cannot be reached. Trying to reconnect..."
+$ git commit --all --message "changes a string"
+[i18n 3637b3d] changes a string
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+```
+
+This check is also performed during linting in CI.  When you open
+a pull request for your branch, a maintainer will review your string
+changes for their translation impact.
+
+
+## Overview
 
 The SecureDrop Client is piloting a [continuous translation
 workflow](https://docs.weblate.org/en/latest/admin/continuous.html) that
