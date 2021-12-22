@@ -4,8 +4,8 @@
 * A sync (`get_sources` + `get_all_submissions` + `get_all_replies`  + `update_local_storage`) should not take longer than 60 seconds over Tor.
 
 ## Benchmarking
-* Loading the source list (breakdown): https://github.com/freedomofpress/securedrop-client/issues/1009#issuecomment-606167102
-* Loading a conversation: https://github.com/freedomofpress/securedrop-client/pull/1049#issuecomment-651402561
+* Sync + loading the source list breakdown (as of March 2020): https://github.com/freedomofpress/securedrop-client/issues/1009#issuecomment-606167102
+* Loading a conversation (as of June 2020): https://github.com/freedomofpress/securedrop-client/pull/1049#issuecomment-651402561
 
 ## Configuration
 
