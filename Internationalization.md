@@ -99,7 +99,7 @@ Server](https://docs.securedrop.org/en/stable/development/i18n.html):
 | --- | --- | --- |
 | 1. **Extract strings from `.py` source code → `.pot` catalog template** | [manual via `i18n_tool.py` during release][securedrop-update-strings] | [`make extract-strings`][Makefile] (enforced by [pre-commit hook][pre-commit] and CI) |
 | 2. **Merge `.pot` catalog template → `.po` catalogs** | [manual via `i18n_tool.py` during release][securedrop-update-strings] | [Weblate add-on](https://docs.weblate.org/en/weblate-4.6/admin/addons.html#addon-weblate-gettext-msgmerge) |
-| 3. **Compile `.po` catalogs → `.mo` machine objects** | [builder playbook via `i18n_tool.py` during release][securedrop-compile-mo] | [Weblate add-on](https://docs.weblate.org/en/weblate-4.6/admin/addons.html#addon-weblate-gettext-mo) |
+| 3. **Compile `.po` catalogs → `.mo` machine objects** | [builder playbook via `i18n_tool.py` during release][securedrop-compile-mo] ([`dev-deps` during development][securedrop-dev-deps]) | [Weblate add-on](https://docs.weblate.org/en/weblate-4.6/admin/addons.html#addon-weblate-gettext-mo) |
 
 In this workflow, each party's localization responsibilities are
 simplified:
@@ -147,5 +147,6 @@ simplified:
 [pre-commit]: https://github.com/freedomofpress/securedrop-client/blob/main/.githooks/pre-commit
 [weblate]: https://weblate.securedrop.org/projects/securedrop/securedrop-client/
 
-[securedrop-update-strings]: https://docs.securedrop.org/en/stable/development/i18n.html?highlight=screenshots#update-strings-to-be-translated
+[securedrop-dev-deps]: https://github.com/freedomofpress/securedrop/blob/717dc6983e2475086f30aa016bcde496aa8bfefd/securedrop/bin/dev-deps#L112-L113
 [securedrop-compile-mo]: https://github.com/freedomofpress/securedrop/blob/develop/install_files/ansible-base/roles/build-securedrop-app-code-deb-pkg/tasks/translations.yml
+[securedrop-update-strings]: https://docs.securedrop.org/en/stable/development/i18n.html?highlight=screenshots#update-strings-to-be-translated
