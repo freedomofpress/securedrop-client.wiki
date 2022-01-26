@@ -135,16 +135,17 @@ simplified:
    they can give feedback on strings well in advance of the release
    period.
 
-3. **Release and localization managers** do not need to do anything
-   special!  As summarized above, developers are responsible for keeping
-   strings up to date; Weblate is responsible for keeping the per-language
-   editable `.po` catalogs and loadable `.mo` machine objects up to
-   date.
+3. **Release and localization managers** do not need to do anything special
+   outside of [preflight testing][preflight]!  As summarized above, developers are
+   responsible for keeping strings up to date; Weblate is responsible for
+   keeping the per-language editable `.po` catalogs and loadable `.mo` machine
+   objects up to date.
 
 [1348]: https://github.com/freedomofpress/securedrop-client/pull/1348
 [Makefile]: https://github.com/freedomofpress/securedrop-client/blob/main/Makefile
 [messages.pot]: https://github.com/freedomofpress/securedrop-client/blob/main/securedrop_client/locale/messages.pot
 [pre-commit]: https://github.com/freedomofpress/securedrop-client/blob/main/.githooks/pre-commit
+[preflight]: https://github.com/freedomofpress/securedrop-client/blob/main/.github/ISSUE_TEMPLATE/release.md
 [weblate]: https://weblate.securedrop.org/projects/securedrop/securedrop-client/
 
 [securedrop-dev-deps]: https://github.com/freedomofpress/securedrop/blob/717dc6983e2475086f30aa016bcde496aa8bfefd/securedrop/bin/dev-deps#L112-L113
