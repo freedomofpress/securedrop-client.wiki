@@ -141,6 +141,18 @@ simplified:
    keeping the per-language editable `.po` catalogs and loadable `.mo` machine
    objects up to date.
 
+4. **The Client** at startup attempts to load the `.mo` machine object
+   corresponding to the value of `$LANG` in the environment and, if successful,
+   displays those strings in the GUI.  If `$LANG` is unset, or if there is no
+   corresponding `.mo` machine object providing a translation, the application
+   falls back to the English source strings.
+
+   Note that this implementation is much simpler than that of the SecureDrop
+   Server.  As a Web application, the Server must (a) let each user change their
+   preferred language across requests but (b) persist that preference during a
+   session.  By contrast, the SecureDrop Client need only load and use the
+   translation specified in `$LANG`.
+
 [1348]: https://github.com/freedomofpress/securedrop-client/pull/1348
 [Makefile]: https://github.com/freedomofpress/securedrop-client/blob/main/Makefile
 [messages.pot]: https://github.com/freedomofpress/securedrop-client/blob/main/securedrop_client/locale/messages.pot
