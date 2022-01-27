@@ -1,6 +1,4 @@
-*This page is a work in progress.*  For more information, see
-<https://github.com/freedomofpress/securedrop-client/issues/1304>
-and <https://docs.securedrop.org/en/stable/development/i18n.html>.
+**Translators:**  Please consult the ["Translations" page of the SecureDrop documentation.][securedrop-translations] for specific instructions.  This page gives a technical overview of how the SecureDrop Client is internationalized, localized, and translated.
 
 ---
 
@@ -162,4 +160,5 @@ simplified:
 
 [securedrop-dev-deps]: https://github.com/freedomofpress/securedrop/blob/717dc6983e2475086f30aa016bcde496aa8bfefd/securedrop/bin/dev-deps#L112-L113
 [securedrop-compile-mo]: https://github.com/freedomofpress/securedrop/blob/develop/install_files/ansible-base/roles/build-securedrop-app-code-deb-pkg/tasks/translations.yml
+[securedrop-translations]: https://docs.securedrop.org/en/stable/development/translations.html
 [securedrop-update-strings]: https://docs.securedrop.org/en/stable/development/i18n.html?highlight=screenshots#update-strings-to-be-translated
