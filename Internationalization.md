@@ -1,4 +1,4 @@
-**Translators:**  Please consult the ["Translations" page of the SecureDrop documentation.][securedrop-translations] for specific instructions.  This page gives a technical overview of how the SecureDrop Client is internationalized, localized, and translated.
+**Translators:**  Please consult the ["Translations" page of the SecureDrop documentation][securedrop-translations] for specific instructions.  This page gives a technical overview of how the SecureDrop Client is internationalized, localized, and translated.
 
 ---
 
