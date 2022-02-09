@@ -6,8 +6,8 @@ Here is a list of client behavior that requires testing before merging a PR.
 - [ ] I can successfully logout as journalist
 - [ ] I can send a document and message from the Source Interface and see it in the client
 - [ ] I can send a reply to a source from the client and see it show up in the reply box
-- [ ] I can see a pending reply in the client (`wget https://gist.githubusercontent.com/creviera/7f19a7d10334359f40dbdbb2354cd13a/raw/a2ef94913a155aa4019b753cf916f844c9cffa3a/pending-reply && git apply pending-reply` then send a reply)
-- [ ] I can see a failed reply in the client (`wget https://gist.githubusercontent.com/creviera/5ba70d50c12b6a6df6f98ed40ad09645/raw/5caef3339ceab1fc997ccb6b9e337bc8828ef12f/failed-reply && git apply failed-reply` then send a reply)
+- [ ] I can see a pending reply in the client (for development environments, you can use: `wget https://gist.githubusercontent.com/creviera/7f19a7d10334359f40dbdbb2354cd13a/raw/a2ef94913a155aa4019b753cf916f844c9cffa3a/pending-reply && git apply pending-reply` then send a reply; alternatively, disconnect the network or `sd-whonix` after sending a reply)
+- [ ] I can see a failed reply in the client (for development environments, you can use: `wget https://gist.githubusercontent.com/creviera/5ba70d50c12b6a6df6f98ed40ad09645/raw/5caef3339ceab1fc997ccb6b9e337bc8828ef12f/failed-reply && git apply failed-reply` then send a reply; alternatively, sign out after the previous step to confirm that the reply transitions to "failed" state)
 - [ ] I can see new source messages appear in the client on a sync
 - [ ] I can delete a source and their docs
 - [ ] I can star and unstar a source and see the same star-state when I log back into the client
