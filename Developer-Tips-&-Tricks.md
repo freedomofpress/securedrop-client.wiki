@@ -38,4 +38,25 @@ index 6b95eda..22dd482 100644
          args.sdc_home,
 ```
 
-That's all! Run `make dev` in the [SD repo](https://github.com/freedomofpress/securedrop), and `./run.sh` in the [client repo](https://github.com/freedomofpress/securedrop-client), and you're all set. 
+That's all! Run `make dev` in the [SD repo](https://github.com/freedomofpress/securedrop), and `./run.sh` in the [client repo](https://github.com/freedomofpress/securedrop-client), and you're all set.
+
+## Simulating network disconnections in Client dev
+
+If you want to test network disconnections (brief periods where the server is unreachable) from your dev environment, assuming you set up your SecureDrop development server using the `make dev` target:
+
+```
+docker network disconnect bridge securedrop-dev-0 # same command with 'connect' to reconnect
+```
+
+## Simulating network disconnections in Client staging/prod VMs
+On Qubes, issue commands in `sd-whonix` vm. On other machines, SSH into the app server.
+
+- To simulate a `RequestTimeoutError`:
+```
+sudo service tor stop # 'start' to restart
+```
+
+- To simulate a `ServerConnectionError`:
+```
+sudo service apache2 stop
+``` 
