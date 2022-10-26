@@ -26,14 +26,16 @@
 | │   ├── \_\_init\_\_.py            | contains the application version     |
 | │   ├── logic.py                   | controller; manage auth, networking  |
 | │   ├── __main__.py                | TK                                   |
-| │   ├── queue.py                   | network operations queuing           |
+| │   ├── queue.py                   | network operations queue class       |
 | |   ├── utils.py                   | safer wrappers for mkdir, untar, etc |
 | |   ├── storage.py                 | database actions                     |
 | │   ├── **resources**              | TK                                   |
-| │       ├── **css**                | css files used to style the gui      |
-| │       ├── **fonts**              | TK                                   |
-| │       └── **images**             | TK                                   |
+| │   |   ├── **css**                | css files used to style the gui      |
+| │   |   ├── **fonts**              | TK                                   |
+| │   |   └── **images**             | TK                                   |
 | │   └── **state**                  | TK                                   |
+| |       ├── domain.py              | TK                                   |
+| |       └── state.py               | TK                                   |
 | ├── setup.cfg                      | TK                                   |
 | ├── setup.py                       | setuptools pkging config             |
 | ├── svs.sqlite                     | database holding client content      |
