@@ -24,26 +24,27 @@
 | │   ├── export.py                  | exports files to qubes sd-devices vm |
 | │   ├── **gui**                    | gui for the application              |
 | │   ├── \_\_init\_\_.py            | contains the application version     |
-| │   ├── logic.py                   | controller; manage auth, networking  |
+| │   ├── logic.py                   | controller, manage auth, networking  |
 | │   ├── __main__.py                | TK                                   |
 | │   ├── queue.py                   | network operations queue class       |
-| |   ├── utils.py                   | safer wrappers for mkdir, untar, etc |
-| |   ├── storage.py                 | database actions                     |
+| │   ├── utils.py                   | safer calls to mkdir, untar etc      |
+| │   ├── storage.py                 | database actions                     |
 | │   ├── **resources**              | TK                                   |
-| │   |   ├── **css**                | css files used to style the gui      |
-| │   |   ├── **fonts**              | TK                                   |
-| │   |   └── **images**             | TK                                   |
+| │   │   ├── **css**                | css files used to style the gui      |
+| │   │   └── **images**             | TK                                   |
 | │   └── **state**                  | TK                                   |
-| |       ├── domain.py              | TK                                   |
-| |       └── state.py               | TK                                   |
+| │       ├── domain.py              | TK                                   |
+| │       └── state.py               | TK                                   |
 | ├── setup.cfg                      | TK                                   |
 | ├── setup.py                       | setuptools pkging config             |
 | ├── svs.sqlite                     | database holding client content      |
 | ├── test-functional.sh             | randomize & run functional tests     |
-| └── **tests**                      | test suite                           |
-|     ├── **api_jobs**               | test networking actions              |
-|     ├── **files**                  | sample files used in testing         |
-|     ├── **functional**             | functional tests                     |
-|     │   └── **cassettes**          | vcr mock network calls for testing   |
-|     ├── **gui**                    | GUI testing                          |
-|     └── **integration**            | GUI integration tests                |
+| ├── **tests**                      | test suite                           |
+| │   ├── **api_jobs**               | test networking actions              |
+| │   ├── **files**                  | sample files used in testing         |
+| │   ├── **functional**             | functional tests                     |
+| │   │   └── cassettes              | vcr mock network calls for testing   |
+| │   ├── **gui**                    | GUI testing                          |
+| │   └── **integration**            | GUI integration tests                |
+| └── update-version.sh              | bump version in setup and config     |
+
