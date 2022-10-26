@@ -19,25 +19,29 @@
 | │   ├── app.py                     | creates & configures the application |
 | │   ├── config.py                  | creates config file in homedir       |
 | │   ├── crypto.py                  | decrypts messages, encrypts replies  |
+| │   ├── database.py                | representation of db                 |
 | │   ├── db.py                      | sqlalchemy models                    |
 | │   ├── export.py                  | exports files to qubes sd-devices vm |
 | │   ├── **gui**                    | gui for the application              |
 | │   ├── \_\_init\_\_.py            | contains the application version     |
-| │   ├── logic.py                   | TK                                   |
+| │   ├── logic.py                   | controller; manage auth, networking  |
 | │   ├── __main__.py                | TK                                   |
-| │   ├── queue.py                   | TK                                   |
-| │   └── **resources**              | TK                                   |
+| │   ├── queue.py                   | network operations queuing           |
+| |   ├── utils.py                   | safer wrappers for mkdir, untar, etc |
+| |   ├── storage.py                 | database actions                     |
+| │   ├── **resources**              | TK                                   |
 | │       ├── **css**                | css files used to style the gui      |
 | │       ├── **fonts**              | TK                                   |
 | │       └── **images**             | TK                                   |
+| │   └── **state**                  | TK                                   |
 | ├── setup.cfg                      | TK                                   |
-| ├── setup.py                       | TK                                   |
-| ├── svs.sqlite                     | TK                                   |
-| ├── test-functional.sh             | TK                                   |
-| └── **tests**                      | TK                                   |
-|     ├── **api_jobs**               | TK                                   |
-|     ├── **files**                  | TK                                   |
-|     ├── **functional**             | TK                                   |
-|     │   └── **cassettes**          | TK                                   |
-|     ├── **gui**                    | TK                                   |
-|     └── **integration**            | TK                                   |
+| ├── setup.py                       | setuptools pkging config             |
+| ├── svs.sqlite                     | database holding client content      |
+| ├── test-functional.sh             | randomize & run functional tests     |
+| └── **tests**                      | test suite                           |
+|     ├── **api_jobs**               | test networking actions              |
+|     ├── **files**                  | sample files used in testing         |
+|     ├── **functional**             | functional tests                     |
+|     │   └── **cassettes**          | vcr mock network calls for testing   |
+|     ├── **gui**                    | GUI testing                          |
+|     └── **integration**            | GUI integration tests                |
