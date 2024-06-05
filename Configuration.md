@@ -6,7 +6,7 @@ Currently:
 * Python programs (e.g., `securedrop-client`) MUST try to load `qubesdb` at runtime (from the `python3-qubesdb` Debian package from the Qubes repository; unavailable from PyPI).  If it's not available, they MUST fall back to environment variables.
 * [`template-from-qubesdb`](https://github.com/freedomofpress/securedrop-client/blob/main/qubesdb-tools/template-from-qubesdb) always reads from QubesDB and never falls back to environment variables.
 
-In Python for some `dataclass.field` `k`:
+Therefore, in Python other than `template-from-qubesdb`, for some `dataclass.field` `k`:
 
 ```mermaid
 flowchart TD
