@@ -19,10 +19,10 @@ end
 subgraph normalize
 ifEmpty
 isNone
-ifNone
 end
 
 subgraph enforce
+ifNone
 getDefault
 checkDefault
 cast
